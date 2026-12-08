@@ -1,0 +1,1962 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Hacienda de los Gálvez | Colotlán, Jalisco</title>
+    <meta name="description" content="Un rinconcito de cielo en la Zona Norte de Jalisco. Hotel Hacienda de los Gálvez en Colotlán, Capital Mundial del Piteado. Hospedaje, Restaurante María Bonita y Eventos.">
+    <link rel="icon" type="image/png" href="./logo/logo-hotel.png">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Cormorant Garamond (Títulos elegantes de Hacienda) & Plus Jakarta Sans (Cuerpo moderno y legible) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        hacienda: {
+                            cream: '#FAF7F2',
+                            sand: '#F0EAE1',
+                            terracotta: '#9E3E22',
+                            terracottaDark: '#7D2E16',
+                            gold: '#C59B5F',
+                            goldLight: '#E5CFA8',
+                            olive: '#2D3B2D',
+                            charcoal: '#1F1D1A'
+                        }
+                    },
+                    fontFamily: {
+                        serif: ['"Cormorant Garamond"', 'serif'],
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #FAF7F2;
+            color: #1F1D1A;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+        
+        /* Patrón sutil inspirado en el bordado de Piteado de Colotlán */
+        .piteado-border {
+            background-image: radial-gradient(#C59B5F 1.5px, transparent 1.5px), radial-gradient(#C59B5F 1.5px, #FAF7F2 1.5px);
+            background-size: 20px 20px;
+            background-position: 0 0, 10px 10px;
+        }
+
+        .hero-gradient {
+            background: linear-gradient(180deg, rgba(20, 17, 15, 0.65) 0%, rgba(20, 17, 15, 0.45) 50%, rgba(20, 17, 15, 0.85) 100%);
+        }
+
+        .card-hover {
+            transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+        }
+        .card-hover:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 20px 30px -10px rgba(31, 29, 26, 0.12);
+        }
+
+        /* Animación suave para el modal y galería */
+        .fade-in {
+            animation: fadeIn 0.35s ease-out forwards;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        /* Scrollbar elegante */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #F0EAE1;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #C59B5F;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #9E3E22;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-hacienda-terracotta selection:text-white">
+
+    <!-- BARRA SUPERIOR DE CONTACTO -->
+    <div class="bg-hacienda-charcoal text-hacienda-sand text-xs py-2.5 px-4 border-b border-white/10 hidden md:block">
+        <div class="max-w-7xl mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-6">
+                <span class="flex items-center gap-2">
+                    <i class="fa-solid fa-location-dot text-hacienda-gold"></i>
+                    San Cristóbal Magallanes #20 / Carr. Federal 23 Km 187, Colotlán, Jalisco
+                </span>
+                <a href="tel:+524999922035" class="flex items-center gap-2 hover:text-hacienda-gold transition-colors">
+                    <i class="fa-solid fa-phone text-hacienda-gold"></i>
+                    +52 (499) 992 2035
+                </a>
+                <span class="flex items-center gap-2">
+                    <i class="fa-regular fa-clock text-hacienda-gold"></i>
+                    Recepción Abierta 24 Horas
+                </span>
+            </div>
+            <div class="flex items-center space-x-4">
+                <span class="text-hacienda-gold font-medium tracking-wider uppercase text-[11px]">«Capital Mundial del Piteado»</span>
+                <div class="h-3 w-[1px] bg-white/20"></div>
+                <a href="https://www.facebook.com/haciendagalvezcolotlan" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="hover:text-hacienda-gold transition-colors">
+                    <i class="fa-brands fa-facebook-f text-sm"></i>
+                </a>
+                <a href="#contacto" aria-label="Instagram" class="hover:text-hacienda-gold transition-colors">
+                    <i class="fa-brands fa-instagram text-sm"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- NAVEGACIÓN PRINCIPAL -->
+    <header id="navbar" class="sticky top-0 z-40 bg-hacienda-cream/95 backdrop-blur-md border-b border-hacienda-gold/20 transition-all duration-300">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20 gap-4">
+                <!-- Logo del Hotel -->
+                <a href="#inicio" class="flex items-center gap-2.5 sm:gap-3 group shrink-0">
+                    <img
+                        src="./logo/logo-hotel.png"
+                        alt="Logotipo oficial de Hotel Hacienda de los Gálvez en Colotlán, Jalisco"
+                        class="h-11 sm:h-12 md:h-14 w-auto object-contain shrink-0 transition-transform duration-300 group-hover:scale-105"
+                    >
+                    <div class="min-w-0">
+                        <span class="block font-serif text-lg sm:text-xl xl:text-[22px] font-bold tracking-tight text-hacienda-charcoal leading-none whitespace-nowrap">
+                            Hacienda de los Gálvez
+                        </span>
+                        <span class="block text-[9px] sm:text-[10px] uppercase tracking-[0.2em] text-hacienda-terracotta font-semibold mt-1 whitespace-nowrap">
+                            Hotel &bull; Colotlán, Jalisco
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Enlaces Desktop -->
+                <nav class="hidden xl:flex items-center gap-4 2xl:gap-6 text-[13px] 2xl:text-sm font-medium text-hacienda-charcoal/85 whitespace-nowrap">
+                    <a href="#inicio" class="hover:text-hacienda-terracotta transition-colors">Inicio</a>
+                    <a href="#nosotros" class="hover:text-hacienda-terracotta transition-colors">La Hacienda</a>
+                    <a href="#habitaciones" class="hover:text-hacienda-terracotta transition-colors">Habitaciones</a>
+                    <a href="#restaurante" class="hover:text-hacienda-terracotta transition-colors">Restaurante María Bonita</a>
+                    <a href="#eventos" class="hover:text-hacienda-terracotta transition-colors">Salón Cielito Lindo</a>
+                    <a href="#instalaciones" class="hover:text-hacienda-terracotta transition-colors">Galería</a>
+                    <a href="#contacto" class="hover:text-hacienda-terracotta transition-colors">Ubicación</a>
+                </nav>
+
+                <!-- Botón Reservar Desktop y Menú Móvil -->
+                <div class="flex items-center gap-2.5 shrink-0">
+                    <button onclick="openBookingModal('Habitación Sencilla o Doble')" class="hidden sm:flex bg-hacienda-terracotta hover:bg-hacienda-terracottaDark text-white text-sm font-semibold px-4 xl:px-5 py-2.5 rounded-lg shadow-sm transition-all items-center gap-2 whitespace-nowrap shrink-0">
+                        <i class="fa-regular fa-calendar-check"></i>
+                        <span>Reservar Ahora</span>
+                    </button>
+
+                    <!-- Botón Menú Móvil -->
+                    <button id="mobile-menu-btn" aria-label="Abrir menú" class="xl:hidden p-2.5 rounded-lg text-hacienda-charcoal hover:bg-hacienda-sand transition-colors shrink-0">
+                        <i id="menu-icon" class="fa-solid fa-bars text-xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menú Desplegable Móvil -->
+        <div id="mobile-menu" class="hidden xl:hidden bg-hacienda-cream border-b border-hacienda-gold/30 px-4 pt-3 pb-6 space-y-3 shadow-xl">
+            <a href="#inicio" class="mobile-link block py-2 px-3 rounded-lg font-medium hover:bg-hacienda-sand">Inicio</a>
+            <a href="#nosotros" class="mobile-link block py-2 px-3 rounded-lg font-medium hover:bg-hacienda-sand">Nosotros y Filosofía</a>
+            <a href="#habitaciones" class="mobile-link block py-2 px-3 rounded-lg font-medium hover:bg-hacienda-sand">64 Habitaciones</a>
+            <a href="#restaurante" class="mobile-link block py-2 px-3 rounded-lg font-medium hover:bg-hacienda-sand">Restaurante María Bonita</a>
+            <a href="#eventos" class="mobile-link block py-2 px-3 rounded-lg font-medium hover:bg-hacienda-sand">Salón Cielito Lindo y Eventos</a>
+            <a href="#instalaciones" class="mobile-link block py-2 px-3 rounded-lg font-medium hover:bg-hacienda-sand">Instalaciones y Galería</a>
+            <a href="#contacto" class="mobile-link block py-2 px-3 rounded-lg font-medium hover:bg-hacienda-sand">Contacto y Mapa</a>
+            <div class="pt-3 border-t border-hacienda-gold/20 flex flex-col gap-2">
+                <button onclick="openBookingModal('Habitación Sencilla o Doble')" class="w-full bg-hacienda-terracotta text-white font-semibold py-3 rounded-lg shadow flex justify-center items-center gap-2">
+                    <i class="fa-regular fa-calendar-check"></i>
+                    Reservar Estancia
+                </button>
+                <a href="tel:+524999922035" class="w-full bg-hacienda-sand text-hacienda-charcoal font-semibold py-2.5 rounded-lg text-center text-sm">
+                    <i class="fa-solid fa-phone mr-1 text-hacienda-terracotta"></i> Llamar: 499 992 2035
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN HERO PRINCIPAL -->
+    <section id="inicio" class="relative min-h-[82vh] flex items-center justify-center overflow-hidden bg-hacienda-charcoal">
+        <video
+            id="hero-video"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster="./videos/video-horizontal-poster.jpg"
+            class="absolute inset-0 w-full h-full object-cover object-center"
+            aria-label="Video panorámico de la fachada, jardines y alberca de Hotel Hacienda de los Gálvez en Colotlán, Jalisco"
+        >
+            <source src="./videos/video-horizontal.mp4" type="video/mp4">
+        </video>
+        <div class="absolute inset-0 hero-gradient"></div>
+
+        <!-- Control discreto de reproducción/pausa del video Hero -->
+        <button
+            type="button"
+            id="hero-video-toggle"
+            aria-label="Pausar video de portada"
+            title="Pausar o reproducir video"
+            class="absolute bottom-16 sm:bottom-20 left-4 sm:left-6 z-20 w-10 h-10 rounded-full bg-hacienda-charcoal/55 hover:bg-hacienda-charcoal/80 text-white/90 border border-hacienda-gold/40 backdrop-blur-md flex items-center justify-center transition-all shadow-md"
+        >
+            <i id="hero-video-icon" class="fa-solid fa-pause text-xs"></i>
+        </button>
+
+        <!-- Contenido Central Hero -->
+        <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center text-white py-20">
+            <div class="inline-flex items-center gap-2 bg-white/10 backdrop-blur-md border border-hacienda-gold/40 px-4 py-1.5 rounded-full text-xs sm:text-sm uppercase tracking-[0.2em] text-hacienda-goldLight mb-6">
+                <i class="fa-solid fa-star text-[10px] text-hacienda-gold"></i>
+                <span>Colotlán, Jalisco &bull; Capital Mundial del Piteado</span>
+                <i class="fa-solid fa-star text-[10px] text-hacienda-gold"></i>
+            </div>
+
+            <h1 class="font-serif text-4xl sm:text-6xl lg:text-7xl font-bold leading-tight mb-6 drop-shadow-sm">
+                Un rinconcito de cielo en la <span class="italic font-normal text-hacienda-goldLight">Zona Norte de Jalisco</span>
+            </h1>
+
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-white/90 font-light leading-relaxed mb-10">
+                Tranquilidad, tradición y belleza arquitectónica. Disfrute de nuestro diseño exterior único en la región, 64 habitaciones cálidas, gastronomía mexicana en <strong>Restaurante María Bonita</strong> y eventos inolvidables.
+            </p>
+
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#habitaciones" class="w-full sm:w-auto bg-hacienda-terracotta hover:bg-hacienda-terracottaDark text-white font-semibold px-8 py-4 rounded-xl shadow-lg transition-all flex items-center justify-center gap-3 text-base">
+                    <span>Explorar Habitaciones</span>
+                    <i class="fa-solid fa-arrow-right text-sm"></i>
+                </a>
+                <a href="#restaurante" class="w-full sm:w-auto bg-white/15 hover:bg-white/25 backdrop-blur-md border border-white/30 text-white font-semibold px-8 py-4 rounded-xl transition-all flex items-center justify-center gap-3 text-base">
+                    <i class="fa-solid fa-utensils text-hacienda-goldLight"></i>
+                    <span>Restaurante María Bonita</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- BARRA FLOTANTE DE RESERVACIÓN RÁPIDA -->
+    <section class="relative z-20 -mt-12 max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="bg-white rounded-2xl shadow-xl border border-hacienda-gold/30 p-6 sm:p-8">
+            <div class="flex items-center justify-between mb-4 pb-3 border-b border-hacienda-sand">
+                <div class="flex items-center gap-2">
+                    <span class="w-2.5 h-2.5 rounded-full bg-emerald-600 animate-pulse"></span>
+                    <span class="text-xs font-bold uppercase tracking-wider text-hacienda-charcoal/70">Consulta de Disponibilidad Directa &bull; Sin Comisiones</span>
+                </div>
+                <span class="text-xs text-hacienda-terracotta font-semibold hidden sm:inline">
+                    <i class="fa-regular fa-clock mr-1"></i> Check-in: 15:00 hrs | Check-out: 12:00 hrs
+                </span>
+            </div>
+
+            <form id="quick-booking-form" novalidate class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4 items-end">
+                <div>
+                    <label for="quick-checkin" class="block text-xs font-semibold uppercase tracking-wider text-hacienda-charcoal/70 mb-1.5">Llegada (Check-in)</label>
+                    <input type="date" id="quick-checkin" required class="w-full bg-hacienda-cream border border-hacienda-gold/40 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-hacienda-terracotta">
+                </div>
+                <div>
+                    <label for="quick-checkout" class="block text-xs font-semibold uppercase tracking-wider text-hacienda-charcoal/70 mb-1.5">Salida (Check-out)</label>
+                    <input type="date" id="quick-checkout" required class="w-full bg-hacienda-cream border border-hacienda-gold/40 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-hacienda-terracotta">
+                </div>
+                <div>
+                    <label for="quick-room" class="block text-xs font-semibold uppercase tracking-wider text-hacienda-charcoal/70 mb-1.5">Tipo de Habitación</label>
+                    <select id="quick-room" class="w-full bg-hacienda-cream border border-hacienda-gold/40 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-hacienda-terracotta">
+                        <option value="Habitación Sencilla o Doble">Habitación Sencilla o Doble</option>
+                        <option value="Habitación King Size">Habitación King Size</option>
+                        <option value="Suite">Suite</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="quick-guests" class="block text-xs font-semibold uppercase tracking-wider text-hacienda-charcoal/70 mb-1.5">Huéspedes</label>
+                    <select id="quick-guests" class="w-full bg-hacienda-cream border border-hacienda-gold/40 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-hacienda-terracotta">
+                        <option value="1 Adulto">1 Adulto</option>
+                        <option value="2 Adultos" selected>2 Adultos</option>
+                        <option value="2 Adultos + 2 Niños">2 Adultos + 2 Niños</option>
+                        <option value="3 a 4 Adultos">3 a 4 Adultos</option>
+                        <option value="Grupo / Evento Especial">Grupo / Evento Especial</option>
+                    </select>
+                </div>
+                <div>
+                    <button type="submit" id="quick-booking-submit" class="w-full bg-hacienda-olive hover:bg-hacienda-charcoal text-white font-semibold py-2.5 px-4 rounded-lg shadow transition-all flex items-center justify-center gap-2 text-sm h-[42px]">
+                        <i class="fa-brands fa-whatsapp text-base text-emerald-400"></i>
+                        <span>Cotizar Estancia</span>
+                    </button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- SECCIÓN NOSOTROS / LA HACIENDA -->
+    <section id="nosotros" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+            <!-- Columna de Texto e Identidad -->
+            <div class="lg:col-span-6 space-y-6">
+                <div class="inline-flex items-center gap-2 text-hacienda-terracotta font-semibold text-xs uppercase tracking-[0.2em]">
+                    <span class="w-8 h-[1px] bg-hacienda-terracotta"></span>
+                    <span>Tradición y Hospitalidad Familiar</span>
+                </div>
+
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-hacienda-charcoal leading-tight">
+                    Diseño exterior único en la región y un interior cálido y acogedor
+                </h2>
+
+                <p class="text-hacienda-charcoal/80 leading-relaxed text-base">
+                    <strong>Hotel Hacienda de los Gálvez</strong> es una empresa orgullosamente familiar fundada en el municipio de <strong>Colotlán, Jalisco</strong>, ofreciendo los mejores servicios de hotelería y descanso tanto a las familias como a los viajeros de negocios que visitan la Zona Norte de Jalisco y el Sur de Zacatecas.
+                </p>
+
+                <p class="text-hacienda-charcoal/80 leading-relaxed text-base">
+                    Nuestra arquitectura estilo hacienda mexicana, rodeada de tranquilidad, jardines, palapa y alberca, se combina con la riqueza cultural de Colotlán, reconocido mundialmente como la <em>«Capital Mundial del Piteado»</em>.
+                </p>
+
+                <!-- Tarjetas de Misión y Visión (Información original conservada) -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4">
+                    <div class="bg-hacienda-sand/70 p-5 rounded-xl border-l-4 border-hacienda-terracotta">
+                        <div class="flex items-center gap-2 font-serif text-xl font-bold text-hacienda-charcoal mb-2">
+                            <i class="fa-solid fa-compass text-hacienda-terracotta text-base"></i>
+                            <h3>Nuestra Misión</h3>
+                        </div>
+                        <p class="text-xs sm:text-sm text-hacienda-charcoal/80 leading-relaxed">
+                            Contribuir con el desarrollo turístico y económico de la región norte de Jalisco, brindando a las familias y visitantes una atención de calidad y personalizada, logrando la preferencia de nuestros clientes.
+                        </p>
+                    </div>
+
+                    <div class="bg-hacienda-sand/70 p-5 rounded-xl border-l-4 border-hacienda-gold">
+                        <div class="flex items-center gap-2 font-serif text-xl font-bold text-hacienda-charcoal mb-2">
+                            <i class="fa-solid fa-eye text-hacienda-gold text-base"></i>
+                            <h3>Nuestra Visión</h3>
+                        </div>
+                        <p class="text-xs sm:text-sm text-hacienda-charcoal/80 leading-relaxed">
+                            Ser reconocidos como la empresa familiar líder en el sector hotelero de la Zona Norte de Jalisco y Sur de Zacatecas ofreciendo un servicio de excelencia.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Indicadores Clave -->
+                <div class="grid grid-cols-3 gap-4 pt-4 border-t border-hacienda-gold/30 text-center sm:text-left">
+                    <div>
+                        <span class="block font-serif text-3xl sm:text-4xl font-bold text-hacienda-terracotta">64</span>
+                        <span class="text-xs uppercase tracking-wider text-hacienda-charcoal/70 font-medium">Habitaciones Equipadas</span>
+                    </div>
+                    <div>
+                        <span class="block font-serif text-3xl sm:text-4xl font-bold text-hacienda-terracotta">24/7</span>
+                        <span class="text-xs uppercase tracking-wider text-hacienda-charcoal/70 font-medium">Recepción y Seguridad</span>
+                    </div>
+                    <div>
+                        <span class="block font-serif text-3xl sm:text-4xl font-bold text-hacienda-terracotta">4.5 <i class="fa-solid fa-star text-lg text-hacienda-gold"></i></span>
+                        <span class="text-xs uppercase tracking-wider text-hacienda-charcoal/70 font-medium">Calificación de Huéspedes</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna de Composición Fotográfica -->
+            <div class="lg:col-span-6 relative">
+                <div class="grid grid-cols-12 gap-4 items-center">
+                    <div class="col-span-7">
+                        <button type="button" onclick="openLightboxGroup('nosotros', 0)" class="block w-full group relative rounded-2xl overflow-hidden shadow-lg border-4 border-white focus:outline-none focus:ring-2 focus:ring-hacienda-gold">
+                            <img
+                                src="./fotos/fotos-areas/areas-exterior-01.jpg"
+                                alt="Fachada tradicional entre buganvilias y jardines de Hotel Hacienda de los Gálvez, Colotlán, Jalisco"
+                                loading="lazy"
+                                decoding="async"
+                                class="w-full h-[380px] sm:h-[440px] object-cover group-hover:scale-105 transition-transform duration-500"
+                            >
+                        </button>
+                    </div>
+                    <div class="col-span-5 space-y-4">
+                        <button type="button" onclick="openLightboxGroup('nosotros', 1)" class="block w-full group relative rounded-2xl overflow-hidden shadow-md border-4 border-white focus:outline-none focus:ring-2 focus:ring-hacienda-gold">
+                            <img
+                                src="./fotos/fotos-areas/areas-dron-05.jpg"
+                                alt="Reflejo de los arcos y palmeras sobre la alberca de Hotel Hacienda de los Gálvez, Colotlán, Jalisco"
+                                loading="lazy"
+                                decoding="async"
+                                class="w-full h-48 sm:h-52 object-cover group-hover:scale-105 transition-transform duration-500"
+                            >
+                        </button>
+                        <div class="bg-hacienda-olive text-hacienda-cream p-5 rounded-2xl shadow-md">
+                            <i class="fa-solid fa-award text-hacienda-gold text-2xl mb-2"></i>
+                            <p class="font-serif italic text-lg leading-snug mb-1">
+                                "Mucho más que un hotel, un paraíso de descanso en Colotlán."
+                            </p>
+                            <span class="text-[11px] uppercase tracking-widest text-hacienda-goldLight block">
+                                Km 187 Carr. Federal 23
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN HOSPEDAJE (64 HABITACIONES) -->
+    <section id="habitaciones" class="py-20 bg-hacienda-sand/60 border-y border-hacienda-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+                <div>
+                    <div class="inline-flex items-center gap-2 text-hacienda-terracotta font-semibold text-xs uppercase tracking-[0.2em] mb-2">
+                        <i class="fa-solid fa-bed"></i>
+                        <span>Descanso Total &bull; 64 Habitaciones</span>
+                    </div>
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-hacienda-charcoal">
+                        Nuestras Habitaciones
+                    </h2>
+                </div>
+                <div class="bg-white px-5 py-3 rounded-xl border border-hacienda-gold/30 flex flex-wrap items-center gap-4 text-xs sm:text-sm shadow-sm">
+                    <span class="flex items-center gap-2 font-medium text-hacienda-charcoal">
+                        <i class="fa-solid fa-key text-hacienda-terracotta"></i>
+                        <strong>Check-in:</strong> 15:00 hrs
+                    </span>
+                    <span class="text-hacienda-gold">|</span>
+                    <span class="flex items-center gap-2 font-medium text-hacienda-charcoal">
+                        <i class="fa-solid fa-door-open text-hacienda-terracotta"></i>
+                        <strong>Check-out:</strong> 12:00 hrs
+                    </span>
+                </div>
+            </div>
+
+            <p class="max-w-3xl text-hacienda-charcoal/80 mb-12 text-base leading-relaxed">
+                El hotel cuenta con <strong>64 habitaciones</strong> diseñadas pensando en la tranquilidad y comodidad que necesitas. Con un diseño interior cálido y acogedor, ofrecemos servicios completos y espacios pensados para un descanso reparador.
+            </p>
+
+            <!-- Grid de Habitaciones -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Habitación 1: Habitación Sencilla o Doble -->
+                <article class="bg-white rounded-2xl overflow-hidden border border-hacienda-gold/25 shadow-sm card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-64 overflow-hidden group cursor-pointer" onclick="openLightboxGroup('sencilla-doble', 0)">
+                            <img
+                                src="./fotos/fotos-sencilla-o-doble/sencilla-doble-03.jpg"
+                                alt="Habitación Sencilla o Doble con dos camas matrimoniales en Hotel Hacienda de los Gálvez, Colotlán, Jalisco"
+                                loading="lazy"
+                                decoding="async"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            >
+                            <span class="absolute top-4 left-4 bg-hacienda-terracotta text-white text-xs font-semibold px-3 py-1 rounded-full shadow">
+                                Más Solicitada
+                            </span>
+                            <button
+                                type="button"
+                                onclick="event.stopPropagation(); openLightboxGroup('sencilla-doble', 0)"
+                                class="absolute bottom-3 right-3 bg-hacienda-charcoal/75 hover:bg-hacienda-terracotta text-white text-[11px] font-semibold px-3 py-1.5 rounded-full backdrop-blur-sm transition-colors flex items-center gap-1.5 shadow"
+                            >
+                                <i class="fa-regular fa-images"></i>
+                                <span>Ver 4 fotos</span>
+                            </button>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-serif text-2xl font-bold text-hacienda-charcoal mb-2">
+                                Habitación Sencilla o Doble
+                            </h3>
+                            <p class="text-sm text-hacienda-charcoal/75 mb-5 leading-relaxed">
+                                Equipada con <strong>2 camas matrimoniales</strong>, diseño cálido estilo hacienda, baño privado completamente equipado y amenidades para estancias familiares o de negocios.
+                            </p>
+                            <ul class="grid grid-cols-2 gap-2.5 text-xs text-hacienda-charcoal/80 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-bed text-hacienda-gold"></i> 2 Camas Matrimoniales</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-wifi text-hacienda-gold"></i> Wi-Fi Gratuito</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-tv text-hacienda-gold"></i> TV con Cable</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-shower text-hacienda-gold"></i> Baño Equipado</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-snowflake text-hacienda-gold"></i> Climatización</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-car text-hacienda-gold"></i> Estacionamiento</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-3 border-t border-hacienda-sand flex items-center justify-between">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-hacienda-olive">Capacidad: 1 a 4 Personas</span>
+                        <a
+                            href="https://wa.me/523327957155?text=Hola%2C%20Hotel%20Hacienda%20de%20los%20G%C3%A1lvez.%20Me%20interesa%20reservar%20una%20*Habitaci%C3%B3n%20Sencilla%20o%20Doble*%20(1%20a%204%20personas).%20%C2%BFMe%20podr%C3%ADan%20confirmar%20disponibilidad%20y%20tarifa%3F"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="bg-hacienda-terracotta hover:bg-hacienda-terracottaDark text-white text-xs font-semibold px-4 py-2.5 rounded-lg transition-colors"
+                        >
+                            Reservar <i class="fa-solid fa-chevron-right ml-1 text-[10px]"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Habitación 2: Habitación King Size -->
+                <article class="bg-white rounded-2xl overflow-hidden border border-hacienda-gold/25 shadow-sm card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-64 overflow-hidden group cursor-pointer" onclick="openLightboxGroup('king-size', 0)">
+                            <img
+                                src="./fotos/fotos-king-size/king-size-02.jpg"
+                                alt="Habitación King Size amplia y luminosa en Hotel Hacienda de los Gálvez, Colotlán, Jalisco"
+                                loading="lazy"
+                                decoding="async"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            >
+                            <span class="absolute top-4 left-4 bg-hacienda-olive text-white text-xs font-semibold px-3 py-1 rounded-full shadow">
+                                Confort Superior
+                            </span>
+                            <button
+                                type="button"
+                                onclick="event.stopPropagation(); openLightboxGroup('king-size', 0)"
+                                class="absolute bottom-3 right-3 bg-hacienda-charcoal/75 hover:bg-hacienda-terracotta text-white text-[11px] font-semibold px-3 py-1.5 rounded-full backdrop-blur-sm transition-colors flex items-center gap-1.5 shadow"
+                            >
+                                <i class="fa-regular fa-images"></i>
+                                <span>Ver 3 fotos</span>
+                            </button>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-serif text-2xl font-bold text-hacienda-charcoal mb-2">
+                                Habitación King Size
+                            </h3>
+                            <p class="text-sm text-hacienda-charcoal/75 mb-5 leading-relaxed">
+                                Espacio luminoso y tranquilo equipado con <strong>cama King Size</strong> para 1 a 2 personas, ideal para parejas o viajeros de negocios que buscan confort superior, privacidad y descanso reparador.
+                            </p>
+                            <ul class="grid grid-cols-2 gap-2.5 text-xs text-hacienda-charcoal/80 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-bed text-hacienda-gold"></i> Cama King Size</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-wifi text-hacienda-gold"></i> Wi-Fi Gratuito</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-laptop text-hacienda-gold"></i> Escritorio / Lectura</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-shower text-hacienda-gold"></i> Baño Equipado</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-tv text-hacienda-gold"></i> TV con Cable</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-snowflake text-hacienda-gold"></i> Climatización</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-3 border-t border-hacienda-sand flex items-center justify-between">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-hacienda-olive">Capacidad: 1 a 2 Personas</span>
+                        <a
+                            href="https://wa.me/523327957155?text=Hola%2C%20Hotel%20Hacienda%20de%20los%20G%C3%A1lvez.%20Me%20interesa%20reservar%20una%20*Habitaci%C3%B3n%20King%20Size*%20(1%20a%202%20personas).%20%C2%BFMe%20podr%C3%ADan%20confirmar%20disponibilidad%20y%20tarifa%3F"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="bg-hacienda-terracotta hover:bg-hacienda-terracottaDark text-white text-xs font-semibold px-4 py-2.5 rounded-lg transition-colors"
+                        >
+                            Reservar <i class="fa-solid fa-chevron-right ml-1 text-[10px]"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Habitación 3: Suite -->
+                <article class="bg-white rounded-2xl overflow-hidden border border-hacienda-gold/25 shadow-sm card-hover flex flex-col justify-between">
+                    <div>
+                        <div class="relative h-64 overflow-hidden group cursor-pointer" onclick="openLightboxGroup('suite', 0)">
+                            <img
+                                src="./fotos/fotos-suite/suite-04.jpg"
+                                alt="Suite familiar con sala de estar, frigobar y dos recámaras en Hotel Hacienda de los Gálvez, Colotlán, Jalisco"
+                                loading="lazy"
+                                decoding="async"
+                                class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                            >
+                            <span class="absolute top-4 left-4 bg-hacienda-gold text-hacienda-charcoal text-xs font-bold px-3 py-1 rounded-full shadow">
+                                Exclusiva y Familiar
+                            </span>
+                            <button
+                                type="button"
+                                onclick="event.stopPropagation(); openLightboxGroup('suite', 0)"
+                                class="absolute bottom-3 right-3 bg-hacienda-charcoal/75 hover:bg-hacienda-terracotta text-white text-[11px] font-semibold px-3 py-1.5 rounded-full backdrop-blur-sm transition-colors flex items-center gap-1.5 shadow"
+                            >
+                                <i class="fa-regular fa-images"></i>
+                                <span>Ver 4 fotos</span>
+                            </button>
+                        </div>
+                        <div class="p-6">
+                            <h3 class="font-serif text-2xl font-bold text-hacienda-charcoal mb-2">
+                                Suite
+                            </h3>
+                            <p class="text-sm text-hacienda-charcoal/75 mb-5 leading-relaxed">
+                                Nuestra estancia más amplia: cuenta con <strong>sala de estar con frigobar</strong>, una recámara privada con <strong>cama King Size</strong> y una segunda recámara con <strong>2 camas matrimoniales</strong>, perfecta para familias.
+                            </p>
+                            <ul class="grid grid-cols-2 gap-2.5 text-xs text-hacienda-charcoal/80 mb-6">
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-couch text-hacienda-gold"></i> Sala con Frigobar</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-bed text-hacienda-gold"></i> 1 Recámara King Size</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-bed text-hacienda-gold"></i> 2 Camas Matrimoniales</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-shower text-hacienda-gold"></i> Baño Privado</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-water-ladder text-hacienda-gold"></i> Acceso a Alberca</li>
+                                <li class="flex items-center gap-2"><i class="fa-solid fa-wifi text-hacienda-gold"></i> Wi-Fi y TV</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="px-6 pb-6 pt-3 border-t border-hacienda-sand flex items-center justify-between">
+                        <span class="text-xs font-semibold uppercase tracking-wider text-hacienda-olive">Ambiente Exclusivo Familiar</span>
+                        <a
+                            href="https://wa.me/523327957155?text=Hola%2C%20Hotel%20Hacienda%20de%20los%20G%C3%A1lvez.%20Me%20interesa%20reservar%20la%20*Suite%20Familiar*.%20%C2%BFMe%20podr%C3%ADan%20confirmar%20disponibilidad%20y%20tarifa%3F"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="bg-hacienda-terracotta hover:bg-hacienda-terracottaDark text-white text-xs font-semibold px-4 py-2.5 rounded-lg transition-colors"
+                        >
+                            Reservar <i class="fa-solid fa-chevron-right ml-1 text-[10px]"></i>
+                        </a>
+                    </div>
+                </article>
+
+            </div>
+
+            <!-- Bloque Recorrido en Video 9:16 — Suite -->
+            <div class="mt-14 bg-white rounded-3xl border border-hacienda-gold/30 shadow-lg p-6 sm:p-10 lg:p-12">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+                    <!-- Columna Izquierda: Atributos reales de la Suite y CTA -->
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 text-hacienda-terracotta font-semibold text-xs uppercase tracking-[0.2em]">
+                            <i class="fa-solid fa-film"></i>
+                            <span>Recorrido en Video &bull; Experiencia Real</span>
+                        </div>
+
+                        <h3 class="font-serif text-3xl sm:text-4xl font-bold text-hacienda-charcoal leading-tight">
+                            Conoce nuestra <span class="text-hacienda-terracotta italic">Suite</span> por dentro
+                        </h3>
+
+                        <p class="text-hacienda-charcoal/80 text-sm sm:text-base leading-relaxed">
+                            Recorre en primera persona la amplitud y calidez de nuestra Suite en <strong>Hotel Hacienda de los Gálvez</strong>. Diseñada para brindar privacidad, convivencia familiar y descanso superior durante tu visita a Colotlán.
+                        </p>
+
+                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 text-sm text-hacienda-charcoal/85">
+                            <li class="flex items-start gap-3 bg-hacienda-cream p-3.5 rounded-xl border border-hacienda-gold/25">
+                                <i class="fa-solid fa-couch text-hacienda-terracotta mt-1"></i>
+                                <span><strong>Sala de estar acogedora</strong> equipada con sillones de piel y frigobar.</span>
+                            </li>
+                            <li class="flex items-start gap-3 bg-hacienda-cream p-3.5 rounded-xl border border-hacienda-gold/25">
+                                <i class="fa-solid fa-bed text-hacienda-terracotta mt-1"></i>
+                                <span><strong>Recámara principal King Size</strong> con iluminación cálida y ventana exterior.</span>
+                            </li>
+                            <li class="flex items-start gap-3 bg-hacienda-cream p-3.5 rounded-xl border border-hacienda-gold/25">
+                                <i class="fa-solid fa-people-roof text-hacienda-terracotta mt-1"></i>
+                                <span><strong>Segunda recámara familiar</strong> equipada con 2 camas matrimoniales.</span>
+                            </li>
+                            <li class="flex items-start gap-3 bg-hacienda-cream p-3.5 rounded-xl border border-hacienda-gold/25">
+                                <i class="fa-solid fa-star text-hacienda-terracotta mt-1"></i>
+                                <span><strong>Ambiente exclusivo</strong> con espejo colonial, baño completo y todos los servicios del hotel.</span>
+                            </li>
+                        </ul>
+
+                        <div class="pt-2 flex flex-wrap items-center gap-3">
+                            <a
+                                href="https://wa.me/523327957155?text=Hola%2C%20Hotel%20Hacienda%20de%20los%20G%C3%A1lvez.%20Me%20interesa%20reservar%20la%20*Suite%20Familiar*.%20%C2%BFMe%20podr%C3%ADan%20confirmar%20disponibilidad%20y%20tarifa%3F"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="bg-hacienda-terracotta hover:bg-hacienda-terracottaDark text-white font-semibold text-sm px-6 py-3.5 rounded-xl shadow transition-colors inline-flex items-center gap-2"
+                            >
+                                <i class="fa-regular fa-calendar-check"></i>
+                                <span>Reservar la Suite</span>
+                            </a>
+                            <button type="button" onclick="openLightboxGroup('suite', 0)" class="bg-hacienda-sand hover:bg-hacienda-gold/30 text-hacienda-charcoal font-semibold text-sm px-5 py-3.5 rounded-xl transition-colors inline-flex items-center gap-2">
+                                <i class="fa-regular fa-images text-hacienda-terracotta"></i>
+                                <span>Ver fotos de la Suite</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Columna Derecha: Marco vertical 9:16 -->
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="relative aspect-[9/16] w-full max-w-[290px] sm:max-w-[320px] mx-auto rounded-3xl border-4 border-hacienda-gold/50 shadow-2xl overflow-hidden bg-hacienda-charcoal">
+                            <video
+                                id="suite-video"
+                                autoplay
+                                muted
+                                loop
+                                playsinline
+                                preload="metadata"
+                                poster="./videos/video-vertical-poster.jpg"
+                                class="w-full h-full object-cover"
+                                aria-label="Recorrido en video vertical por el interior de la Suite de Hotel Hacienda de los Gálvez en Colotlán, Jalisco"
+                            >
+                                <source src="./videos/video-vertical.mp4" type="video/mp4">
+                            </video>
+                            <button
+                                type="button"
+                                id="suite-video-toggle"
+                                aria-label="Pausar video recorrido de la Suite"
+                                title="Pausar o reproducir video"
+                                class="absolute bottom-4 right-4 z-10 w-10 h-10 rounded-full bg-hacienda-charcoal/70 hover:bg-hacienda-terracotta text-white border border-hacienda-gold/50 backdrop-blur-md flex items-center justify-center transition-all shadow-lg"
+                            >
+                                <i id="suite-video-icon" class="fa-solid fa-pause text-xs"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN GASTRONOMÍA: RESTAURANTE MARÍA BONITA -->
+    <section id="restaurante" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-hacienda-charcoal text-hacienda-cream rounded-3xl overflow-hidden shadow-2xl border border-hacienda-gold/30">
+            <div class="grid grid-cols-1 lg:grid-cols-12">
+                <!-- Imagen del Restaurante -->
+                <div class="lg:col-span-6 relative min-h-[360px] lg:min-h-full group cursor-pointer overflow-hidden" onclick="openLightboxGroup('restaurante', 0)">
+                    <img
+                        src="./fotos/fotos-restaurante/restaurante-02.jpg"
+                        alt="Terraza exterior del Restaurante María Bonita en Hotel Hacienda de los Gálvez, Colotlán, Jalisco"
+                        loading="lazy"
+                        decoding="async"
+                        class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                    >
+                    <div class="absolute inset-0 bg-gradient-to-t from-hacienda-charcoal via-transparent to-transparent lg:bg-gradient-to-r lg:from-transparent lg:to-hacienda-charcoal/90 pointer-events-none"></div>
+                    <div class="absolute bottom-6 left-6 bg-hacienda-terracotta text-white px-4 py-2 rounded-xl shadow-lg text-xs font-semibold uppercase tracking-wider">
+                        <i class="fa-regular fa-clock mr-1.5"></i> Abierto de 08:00 a 22:00 hrs
+                    </div>
+                </div>
+
+                <!-- Información de Restaurante María Bonita -->
+                <div class="lg:col-span-6 p-8 sm:p-12 lg:p-14 flex flex-col justify-center space-y-6">
+                    <div class="inline-flex items-center gap-2 text-hacienda-gold font-semibold text-xs uppercase tracking-[0.2em]">
+                        <i class="fa-solid fa-utensils"></i>
+                        <span>Sazón Mexicano Tradicional</span>
+                    </div>
+
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-white leading-tight">
+                        Restaurante <span class="text-hacienda-gold italic">«María Bonita»</span>
+                    </h2>
+
+                    <p class="text-hacienda-sand/90 leading-relaxed text-base">
+                        Deleita tu paladar con nuestro auténtico sazón mexicano. <strong>Restaurante María Bonita</strong> te ofrece una gran variedad de platillos típicos de la región <strong>Norte de Jalisco y Sur de Zacatecas</strong>, preparados al mero estilo mexicano para huéspedes y visitantes locales.
+                    </p>
+
+                    <!-- Destacado Buffet Dominical -->
+                    <div class="bg-white/5 border border-hacienda-gold/30 rounded-2xl p-5 space-y-2">
+                        <div class="flex items-center justify-between">
+                            <span class="font-serif text-xl font-bold text-hacienda-goldLight flex items-center gap-2">
+                                <i class="fa-solid fa-bell-concierge text-hacienda-gold"></i>
+                                Servicio de Buffet Dominical
+                            </span>
+                            <span class="text-[11px] uppercase tracking-wider bg-hacienda-gold/20 text-hacienda-goldLight px-2.5 py-1 rounded-full font-semibold">
+                                Tradición Familiar
+                            </span>
+                        </div>
+                        <p class="text-xs sm:text-sm text-hacienda-sand/80 leading-relaxed">
+                            Contamos con nuestro <strong>buffet tradicional dominical</strong> con una extensa barra de guisados regionales, antojitos mexicanos, tortillas recién hechas, postres y café de olla.
+                        </p>
+                    </div>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2 text-sm">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-lg bg-hacienda-gold/15 flex items-center justify-center text-hacienda-gold">
+                                <i class="fa-solid fa-mug-saucer"></i>
+                            </div>
+                            <div>
+                                <span class="block font-semibold text-white">Desayunos, Comidas y Cenas</span>
+                                <span class="text-xs text-hacienda-sand/70">Servicio de 8:00 a.m. a 10:00 p.m.</span>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-lg bg-hacienda-gold/15 flex items-center justify-center text-hacienda-gold">
+                                <i class="fa-solid fa-users"></i>
+                            </div>
+                            <div>
+                                <span class="block font-semibold text-white">Abierto al Público General</span>
+                                <span class="text-xs text-hacienda-sand/70">Reservaciones para familias y grupos</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Galería rápida de espacios del Restaurante -->
+                    <div class="pt-1">
+                        <span class="block text-[11px] uppercase tracking-widest text-hacienda-goldLight/80 font-semibold mb-2.5">
+                            <i class="fa-regular fa-images mr-1"></i> Conoce nuestra terraza y comedor &bull; Clic para ampliar
+                        </span>
+                        <div class="grid grid-cols-3 gap-3">
+                            <button type="button" onclick="openLightboxGroup('restaurante', 1)" class="group relative aspect-[16/10] rounded-xl overflow-hidden border border-hacienda-gold/30 focus:outline-none focus:ring-2 focus:ring-hacienda-gold">
+                                <img src="./fotos/fotos-restaurante/restaurante-01.jpg" alt="Terraza techada del Restaurante María Bonita en Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            </button>
+                            <button type="button" onclick="openLightboxGroup('restaurante', 2)" class="group relative aspect-[16/10] rounded-xl overflow-hidden border border-hacienda-gold/30 focus:outline-none focus:ring-2 focus:ring-hacienda-gold">
+                                <img src="./fotos/fotos-restaurante/restaurante-03.jpg" alt="Comedor interior del Restaurante María Bonita en Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            </button>
+                            <button type="button" onclick="openLightboxGroup('restaurante', 3)" class="group relative aspect-[16/10] rounded-xl overflow-hidden border border-hacienda-gold/30 focus:outline-none focus:ring-2 focus:ring-hacienda-gold">
+                                <img src="./fotos/fotos-restaurante/restaurante-04.jpg" alt="Salón comedor familiar del Restaurante María Bonita en Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <a
+                            href="https://wa.me/523327957155?text=Hola%2C%20Hotel%20Hacienda%20de%20los%20G%C3%A1lvez.%20Me%20gustar%C3%ADa%20reservar%20una%20mesa%20en%20*Restaurante%20Mar%C3%ADa%20Bonita*."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="bg-hacienda-gold hover:bg-hacienda-goldLight text-hacienda-charcoal font-bold text-sm px-6 py-3.5 rounded-xl transition-colors inline-flex items-center gap-2"
+                        >
+                            <i class="fa-solid fa-calendar-day"></i>
+                            <span>Reservar Mesa en María Bonita</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN SALÓN DE EVENTOS Y CONVENCIONES «CIELITO LINDO» -->
+    <section id="eventos" class="py-16 bg-hacienda-sand/50 border-t border-hacienda-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6 order-2 lg:order-1 space-y-6">
+                    <div class="inline-flex items-center gap-2 text-hacienda-terracotta font-semibold text-xs uppercase tracking-[0.2em]">
+                        <i class="fa-solid fa-champagne-glasses"></i>
+                        <span>Eventos Especiales y Empresariales</span>
+                    </div>
+
+                    <h2 class="font-serif text-3xl sm:text-5xl font-bold text-hacienda-charcoal leading-tight">
+                        Salón de Eventos y Convenciones <span class="text-hacienda-terracotta italic">«Cielito Lindo»</span>
+                    </h2>
+
+                    <p class="text-hacienda-charcoal/80 leading-relaxed text-base">
+                        Contamos con diferentes salones adaptables ya sea para celebraciones familiares inolvidables, reuniones de trabajo o grandes convenciones. En <strong>Salón «Cielito Lindo»</strong> nos ocupamos de todos los detalles con el primer nivel de profesionalismo que nos caracteriza.
+                    </p>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="bg-white p-4 rounded-xl border border-hacienda-gold/25 flex items-start gap-3">
+                            <i class="fa-solid fa-briefcase text-hacienda-terracotta mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-sm text-hacienda-charcoal">Eventos Empresariales</h4>
+                                <p class="text-xs text-hacienda-charcoal/70 mt-0.5">Convenciones, capacitaciones, reuniones para ventas y conferencias.</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-hacienda-gold/25 flex items-start gap-3">
+                            <i class="fa-solid fa-mug-hot text-hacienda-terracotta mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-sm text-hacienda-charcoal">Coffee Breaks y Banquetes</h4>
+                                <p class="text-xs text-hacienda-charcoal/70 mt-0.5">Servicio gastronómico integral a cargo de Restaurante María Bonita.</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-hacienda-gold/25 flex items-start gap-3">
+                            <i class="fa-solid fa-champagne-glasses text-hacienda-terracotta mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-sm text-hacienda-charcoal">Bodas y Eventos Sociales</h4>
+                                <p class="text-xs text-hacienda-charcoal/70 mt-0.5">XV años, bautizos, aniversarios y graduaciones en un entorno único.</p>
+                            </div>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl border border-hacienda-gold/25 flex items-start gap-3">
+                            <i class="fa-solid fa-hotel text-hacienda-terracotta mt-1"></i>
+                            <div>
+                                <h4 class="font-bold text-sm text-hacienda-charcoal">Hospedaje para Invitados</h4>
+                                <p class="text-xs text-hacienda-charcoal/70 mt-0.5">64 habitaciones disponibles en el mismo recinto para tus asistentes.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="pt-2">
+                        <a
+                            href="https://wa.me/523327957155?text=Hola%2C%20Hotel%20Hacienda%20de%20los%20G%C3%A1lvez.%20Me%20gustar%C3%ADa%20solicitar%20una%20cotizaci%C3%B3n%20para%20un%20evento%20o%20convenci%C3%B3n%20en%20el%20*Sal%C3%B3n%20Cielito%20Lindo*."
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="bg-hacienda-terracotta hover:bg-hacienda-terracottaDark text-white font-semibold text-sm px-6 py-3.5 rounded-xl shadow transition-colors inline-flex items-center gap-2"
+                        >
+                            <i class="fa-solid fa-file-signature"></i>
+                            <span>Cotizar Evento o Convención</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Imagen Salón Cielito Lindo y Miniaturas -->
+                <div class="lg:col-span-6 order-1 lg:order-2 space-y-4">
+                    <div class="relative group cursor-pointer rounded-3xl overflow-hidden shadow-xl border-4 border-white" onclick="openLightboxGroup('eventos', 0)">
+                        <img
+                            src="./fotos/fotos-eventos/eventos-03.jpg"
+                            alt="Vista panorámica del Salón de Eventos y Convenciones Cielito Lindo en Hotel Hacienda de los Gálvez, Colotlán, Jalisco"
+                            loading="lazy"
+                            decoding="async"
+                            class="w-full h-[380px] sm:h-[440px] object-cover group-hover:scale-105 transition-transform duration-700"
+                        >
+                        <div class="absolute bottom-4 right-4 left-4 sm:left-auto bg-white/95 backdrop-blur-sm px-5 py-3.5 rounded-2xl shadow-lg border border-hacienda-gold/30 max-w-xs">
+                            <span class="block font-serif font-bold text-lg text-hacienda-charcoal">Salón «Cielito Lindo»</span>
+                            <span class="text-xs text-hacienda-charcoal/70">Atención personalizada para convenciones, bodas y reuniones ejecutivas.</span>
+                        </div>
+                    </div>
+
+                    <!-- Tira de miniaturas clicables de Eventos -->
+                    <div class="grid grid-cols-5 gap-2.5">
+                        <button type="button" onclick="openLightboxGroup('eventos', 1)" class="group aspect-[4/3] rounded-xl overflow-hidden border-2 border-white shadow-sm hover:border-hacienda-terracotta transition-all focus:outline-none focus:ring-2 focus:ring-hacienda-gold">
+                            <img src="./fotos/fotos-eventos/eventos-02.jpg" alt="Montaje imperial en Salón Cielito Lindo de Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </button>
+                        <button type="button" onclick="openLightboxGroup('eventos', 2)" class="group aspect-[4/3] rounded-xl overflow-hidden border-2 border-white shadow-sm hover:border-hacienda-terracotta transition-all focus:outline-none focus:ring-2 focus:ring-hacienda-gold">
+                            <img src="./fotos/fotos-eventos/eventos-11.jpg" alt="Decoración elegante de boda en Salón Cielito Lindo de Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </button>
+                        <button type="button" onclick="openLightboxGroup('eventos', 3)" class="group aspect-[4/3] rounded-xl overflow-hidden border-2 border-white shadow-sm hover:border-hacienda-terracotta transition-all focus:outline-none focus:ring-2 focus:ring-hacienda-gold">
+                            <img src="./fotos/fotos-eventos/eventos-01.jpg" alt="Mesa montada con platos dorados y arreglos florales en Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </button>
+                        <button type="button" onclick="openLightboxGroup('eventos', 4)" class="group aspect-[4/3] rounded-xl overflow-hidden border-2 border-white shadow-sm hover:border-hacienda-terracotta transition-all focus:outline-none focus:ring-2 focus:ring-hacienda-gold">
+                            <img src="./fotos/fotos-eventos/eventos-06.jpg" alt="Platillo gourmet para banquetes en Salón Cielito Lindo de Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </button>
+                        <button type="button" onclick="openLightboxGroup('eventos', 5)" class="group aspect-[4/3] rounded-xl overflow-hidden border-2 border-white shadow-sm hover:border-hacienda-terracotta transition-all focus:outline-none focus:ring-2 focus:ring-hacienda-gold">
+                            <img src="./fotos/fotos-eventos/eventos-07.jpg" alt="Celebración y pista iluminada de eventos sociales en Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN INSTALACIONES Y GALERÍA -->
+    <section id="instalaciones" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-3xl mx-auto mb-12">
+            <div class="inline-flex items-center gap-2 text-hacienda-terracotta font-semibold text-xs uppercase tracking-[0.2em] mb-2">
+                <i class="fa-solid fa-camera-retro"></i>
+                <span>Recorrido Visual</span>
+            </div>
+            <h2 class="font-serif text-3xl sm:text-5xl font-bold text-hacienda-charcoal mb-4">
+                Nuestras Instalaciones
+            </h2>
+            <p class="text-hacienda-charcoal/75 text-base">
+                Descubre cada rincón de <strong>Hotel Hacienda de los Gálvez</strong>: desde nuestra alberca y palapa hasta nuestras áreas verdes, gastronomía y arquitectura tradicional en Colotlán.
+            </p>
+
+            <!-- Botones de Filtro de Galería -->
+            <div class="flex flex-wrap justify-center gap-2 mt-8">
+                <button onclick="filterGallery('all')" class="gallery-btn active bg-hacienda-terracotta text-white text-xs font-semibold px-4 py-2 rounded-full transition-all" data-filter="all">
+                    Todos
+                </button>
+                <button onclick="filterGallery('exteriores')" class="gallery-btn bg-hacienda-sand text-hacienda-charcoal hover:bg-hacienda-gold/30 text-xs font-semibold px-4 py-2 rounded-full transition-all" data-filter="exteriores">
+                    Exteriores
+                </button>
+                <button onclick="filterGallery('alberca')" class="gallery-btn bg-hacienda-sand text-hacienda-charcoal hover:bg-hacienda-gold/30 text-xs font-semibold px-4 py-2 rounded-full transition-all" data-filter="alberca">
+                    Alberca
+                </button>
+                <button onclick="filterGallery('gastronomia')" class="gallery-btn bg-hacienda-sand text-hacienda-charcoal hover:bg-hacienda-gold/30 text-xs font-semibold px-4 py-2 rounded-full transition-all" data-filter="gastronomia">
+                    Gastronomía
+                </button>
+                <button onclick="filterGallery('eventos')" class="gallery-btn bg-hacienda-sand text-hacienda-charcoal hover:bg-hacienda-gold/30 text-xs font-semibold px-4 py-2 rounded-full transition-all" data-filter="eventos">
+                    Eventos
+                </button>
+            </div>
+        </div>
+
+        <!-- Cuadrícula de Galería -->
+        <div id="gallery-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- 1. Exteriores: Fachada Principal -->
+            <div class="gallery-item group relative h-72 rounded-2xl overflow-hidden shadow-sm border border-hacienda-gold/20 cursor-pointer" data-category="exteriores" data-caption="Fachada principal de Hotel Hacienda de los Gálvez en Colotlán, Jalisco" onclick="openGalleryLightbox(this)">
+                <img src="./fotos/fotos-areas/areas-dron-01.jpg" alt="Fachada principal con cipreses y palmeras de Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent flex items-end p-6">
+                    <div class="text-white">
+                        <span class="text-[10px] uppercase tracking-widest text-hacienda-goldLight font-semibold">Exteriores</span>
+                        <h4 class="font-serif text-xl font-bold">Fachada Principal de la Hacienda</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. Alberca: Vista Panorámica -->
+            <div class="gallery-item group relative h-72 rounded-2xl overflow-hidden shadow-sm border border-hacienda-gold/20 cursor-pointer" data-category="alberca" data-caption="Vista aérea de la alberca, chapoteadero, jardines y palapa en Hotel Hacienda de los Gálvez" onclick="openGalleryLightbox(this)">
+                <img src="./fotos/fotos-areas/areas-dron-06.jpg" alt="Vista panorámica de la alberca, palapa y jardines de Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent flex items-end p-6">
+                    <div class="text-white">
+                        <span class="text-[10px] uppercase tracking-widest text-hacienda-goldLight font-semibold">Alberca y Palapa</span>
+                        <h4 class="font-serif text-xl font-bold">Panorámica de Alberca y Jardines</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. Gastronomía: Terraza María Bonita -->
+            <div class="gallery-item group relative h-72 rounded-2xl overflow-hidden shadow-sm border border-hacienda-gold/20 cursor-pointer" data-category="gastronomia" data-caption="Terraza techada del Restaurante María Bonita en Hotel Hacienda de los Gálvez" onclick="openGalleryLightbox(this)">
+                <img src="./fotos/fotos-restaurante/restaurante-01.jpg" alt="Terraza techada del Restaurante María Bonita en Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent flex items-end p-6">
+                    <div class="text-white">
+                        <span class="text-[10px] uppercase tracking-widest text-hacienda-goldLight font-semibold">Restaurante María Bonita</span>
+                        <h4 class="font-serif text-xl font-bold">Terraza al Aire Libre</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. Exteriores: Arcos y Jardines -->
+            <div class="gallery-item group relative h-72 rounded-2xl overflow-hidden shadow-sm border border-hacienda-gold/20 cursor-pointer" data-category="exteriores" data-caption="Arquitectura de arcos, teja y jardines verdes en Hotel Hacienda de los Gálvez" onclick="openGalleryLightbox(this)">
+                <img src="./fotos/fotos-areas/areas-dron-02.jpg" alt="Vista lateral de arcos, habitaciones y jardines de Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent flex items-end p-6">
+                    <div class="text-white">
+                        <span class="text-[10px] uppercase tracking-widest text-hacienda-goldLight font-semibold">Exteriores</span>
+                        <h4 class="font-serif text-xl font-bold">Arcos, Teja y Áreas Verdes</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. Eventos: Montaje Imperial -->
+            <div class="gallery-item group relative h-72 rounded-2xl overflow-hidden shadow-sm border border-hacienda-gold/20 cursor-pointer" data-category="eventos" data-caption="Montaje imperial con iluminación cálida en Salón Cielito Lindo de Hotel Hacienda de los Gálvez" onclick="openGalleryLightbox(this)">
+                <img src="./fotos/fotos-eventos/eventos-02.jpg" alt="Montaje imperial para eventos en Salón Cielito Lindo de Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent flex items-end p-6">
+                    <div class="text-white">
+                        <span class="text-[10px] uppercase tracking-widest text-hacienda-goldLight font-semibold">Salón Cielito Lindo</span>
+                        <h4 class="font-serif text-xl font-bold">Montaje Imperial de Eventos</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. Alberca: Chapoteadero y Camastros -->
+            <div class="gallery-item group relative h-72 rounded-2xl overflow-hidden shadow-sm border border-hacienda-gold/20 cursor-pointer" data-category="alberca" data-caption="Alberca familiar, chapoteadero, camastros y área infantil en Hotel Hacienda de los Gálvez" onclick="openGalleryLightbox(this)">
+                <img src="./fotos/fotos-areas/areas-dron-03.jpg" alt="Alberca familiar, camastros y juegos infantiles de Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent flex items-end p-6">
+                    <div class="text-white">
+                        <span class="text-[10px] uppercase tracking-widest text-hacienda-goldLight font-semibold">Alberca</span>
+                        <h4 class="font-serif text-xl font-bold">Alberca, Chapoteadero y Descanso</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. Gastronomía: Platillo de Banquete -->
+            <div class="gallery-item group relative h-72 rounded-2xl overflow-hidden shadow-sm border border-hacienda-gold/20 cursor-pointer" data-category="gastronomia" data-caption="Platillo de alta cocina para banquetes y eventos en Hotel Hacienda de los Gálvez" onclick="openGalleryLightbox(this)">
+                <img src="./fotos/fotos-eventos/eventos-06.jpg" alt="Platillo gourmet en salsa cremosa con arándanos y almendras en Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent flex items-end p-6">
+                    <div class="text-white">
+                        <span class="text-[10px] uppercase tracking-widest text-hacienda-goldLight font-semibold">Gastronomía y Banquetes</span>
+                        <h4 class="font-serif text-xl font-bold">Alta Cocina y Sazón Regional</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8. Exteriores: Calzada Empedrada -->
+            <div class="gallery-item group relative h-72 rounded-2xl overflow-hidden shadow-sm border border-hacienda-gold/20 cursor-pointer" data-category="exteriores" data-caption="Calzada empedrada y arcos de piedra tradicionales de acceso a Hotel Hacienda de los Gálvez" onclick="openGalleryLightbox(this)">
+                <img src="./fotos/fotos-areas/areas-dron-04.jpg" alt="Calzada empedrada de acceso con arcos de piedra y palmeras en Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent flex items-end p-6">
+                    <div class="text-white">
+                        <span class="text-[10px] uppercase tracking-widest text-hacienda-goldLight font-semibold">Exteriores</span>
+                        <h4 class="font-serif text-xl font-bold">Calzada y Arcos de Piedra</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9. Gastronomía: Comedor Interior 1 -->
+            <div class="gallery-item group relative h-72 rounded-2xl overflow-hidden shadow-sm border border-hacienda-gold/20 cursor-pointer" data-category="gastronomia" data-caption="Comedor interior del Restaurante María Bonita en Hotel Hacienda de los Gálvez" onclick="openGalleryLightbox(this)">
+                <img src="./fotos/fotos-restaurante/restaurante-03.jpg" alt="Comedor interior con mobiliario de madera en Restaurante María Bonita, Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent flex items-end p-6">
+                    <div class="text-white">
+                        <span class="text-[10px] uppercase tracking-widest text-hacienda-goldLight font-semibold">Restaurante María Bonita</span>
+                        <h4 class="font-serif text-xl font-bold">Comedor Interior Tradicional</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10. Eventos: Bodas y Celebraciones -->
+            <div class="gallery-item group relative h-72 rounded-2xl overflow-hidden shadow-sm border border-hacienda-gold/20 cursor-pointer" data-category="eventos" data-caption="Decoración estilo boho-elegante para bodas en Salón Cielito Lindo de Hotel Hacienda de los Gálvez" onclick="openGalleryLightbox(this)">
+                <img src="./fotos/fotos-eventos/eventos-11.jpg" alt="Montaje de boda con cortinajes y luces cálidas en Salón Cielito Lindo, Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent flex items-end p-6">
+                    <div class="text-white">
+                        <span class="text-[10px] uppercase tracking-widest text-hacienda-goldLight font-semibold">Salón Cielito Lindo</span>
+                        <h4 class="font-serif text-xl font-bold">Bodas y Celebraciones Especiales</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11. Exteriores: Buganvilias y Jardín -->
+            <div class="gallery-item group relative h-72 rounded-2xl overflow-hidden shadow-sm border border-hacienda-gold/20 cursor-pointer" data-category="exteriores" data-caption="Fachada de la hacienda enmarcada por buganvilias en Hotel Hacienda de los Gálvez" onclick="openGalleryLightbox(this)">
+                <img src="./fotos/fotos-areas/areas-exterior-01.jpg" alt="Fachada tradicional enmarcada con buganvilias en Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent flex items-end p-6">
+                    <div class="text-white">
+                        <span class="text-[10px] uppercase tracking-widest text-hacienda-goldLight font-semibold">Exteriores</span>
+                        <h4 class="font-serif text-xl font-bold">Jardines y Buganvilias</h4>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 12. Gastronomía: Comedor Interior 2 -->
+            <div class="gallery-item group relative h-72 rounded-2xl overflow-hidden shadow-sm border border-hacienda-gold/20 cursor-pointer" data-category="gastronomia" data-caption="Espacio familiar para desayunos, comidas y buffet dominical en Restaurante María Bonita" onclick="openGalleryLightbox(this)">
+                <img src="./fotos/fotos-restaurante/restaurante-04.jpg" alt="Salón comedor del Restaurante María Bonita para familias y grupos en Hotel Hacienda de los Gálvez, Colotlán, Jalisco" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent flex items-end p-6">
+                    <div class="text-white">
+                        <span class="text-[10px] uppercase tracking-widest text-hacienda-goldLight font-semibold">Restaurante María Bonita</span>
+                        <h4 class="font-serif text-xl font-bold">Ambiente Familiar y Buffet</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- BANNER CULTURAL: COLOTLÁN, CAPITAL MUNDIAL DEL PITEADO -->
+    <section class="bg-hacienda-olive text-hacienda-cream py-14 px-4 border-y-4 border-hacienda-gold">
+        <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8">
+            <div class="space-y-2 text-center md:text-left max-w-2xl">
+                <span class="text-xs uppercase tracking-[0.25em] text-hacienda-gold font-semibold">Orgullo de Nuestra Tierra</span>
+                <h3 class="font-serif text-3xl sm:text-4xl font-bold">
+                    Colotlán, Jalisco: «Capital Mundial del Piteado»
+                </h3>
+                <p class="text-sm text-hacienda-sand/85 leading-relaxed">
+                    Durante tu estancia en <strong>Hotel Hacienda de los Gálvez</strong>, descubre la riqueza artesanal del bordado en fibra de pita sobre cuero, la gastronomía regional y la calidez de la Zona Norte de Jalisco.
+                </p>
+            </div>
+            <div class="shrink-0">
+                <a href="#contacto" class="bg-hacienda-gold hover:bg-hacienda-goldLight text-hacienda-charcoal font-bold text-sm px-7 py-4 rounded-xl shadow-lg transition-all inline-flex items-center gap-2">
+                    <i class="fa-solid fa-route"></i>
+                    <span>Cómo Llegar al Hotel</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN DE CONTACTO Y UBICACIÓN -->
+    <section id="contacto" class="py-20 sm:py-28 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+            <!-- Datos de Contacto Reales -->
+            <div class="lg:col-span-5 space-y-6">
+                <div class="inline-flex items-center gap-2 text-hacienda-terracotta font-semibold text-xs uppercase tracking-[0.2em]">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <span>Contacto Directo</span>
+                </div>
+
+                <h2 class="font-serif text-3xl sm:text-5xl font-bold text-hacienda-charcoal">
+                    Estamos listos para recibirte
+                </h2>
+
+                <p class="text-hacienda-charcoal/75 text-sm sm:text-base leading-relaxed">
+                    Comunícate con nuestra recepción abierta las 24 horas para reservaciones individuales, tarifas de grupos empresariales o cotizaciones en el Salón Cielito Lindo.
+                </p>
+
+                <div class="space-y-4 pt-2">
+                    <div class="bg-white p-5 rounded-2xl border border-hacienda-gold/30 flex items-start gap-4 shadow-sm">
+                        <div class="w-11 h-11 rounded-xl bg-hacienda-terracotta/10 text-hacienda-terracotta flex items-center justify-center shrink-0 text-lg">
+                            <i class="fa-solid fa-map-location-dot"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm text-hacienda-charcoal">Domicilio y Ubicación</h4>
+                            <p class="text-xs sm:text-sm text-hacienda-charcoal/80 mt-1">
+                                Calle San Cristóbal Magallanes #20<br>
+                                Carretera Federal No. 23, Km 187<br>
+                                C.P. 46200, Colotlán, Jalisco, México.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-2xl border border-hacienda-gold/30 flex items-start gap-4 shadow-sm">
+                        <div class="w-11 h-11 rounded-xl bg-hacienda-terracotta/10 text-hacienda-terracotta flex items-center justify-center shrink-0 text-lg">
+                            <i class="fa-solid fa-phone-volume"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm text-hacienda-charcoal">Teléfono Recepción (24 Horas)</h4>
+                            <p class="text-xs sm:text-sm text-hacienda-charcoal/80 mt-1">
+                                <a href="tel:+524999922035" class="font-semibold text-hacienda-terracotta hover:underline">+52 (499) 992 2035</a>
+                            </p>
+                            <span class="text-[11px] text-emerald-700 font-medium">Atención todos los días del año</span>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-5 rounded-2xl border border-hacienda-gold/30 flex items-start gap-4 shadow-sm">
+                        <div class="w-11 h-11 rounded-xl bg-hacienda-terracotta/10 text-hacienda-terracotta flex items-center justify-center shrink-0 text-lg">
+                            <i class="fa-solid fa-envelope-open-text"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-bold text-sm text-hacienda-charcoal">Correo Electrónico y Redes</h4>
+                            <p class="text-xs sm:text-sm text-hacienda-charcoal/80 mt-1">
+                                <a href="mailto:h_h_galvez@hotmail.com" class="hover:text-hacienda-terracotta underline">h_h_galvez@hotmail.com</a>
+                            </p>
+                            <div class="flex items-center gap-3 mt-2 text-xs font-semibold text-hacienda-charcoal">
+                                <a href="https://www.facebook.com/haciendagalvezcolotlan" target="_blank" rel="noopener noreferrer" class="text-hacienda-terracotta hover:underline flex items-center gap-1">
+                                    <i class="fa-brands fa-facebook"></i> Facebook Oficial
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Formulario de Contacto + Mapa de Colotlán -->
+            <div class="lg:col-span-7 space-y-6">
+                <div class="bg-white p-6 sm:p-8 rounded-3xl border border-hacienda-gold/30 shadow-md">
+                    <h3 class="font-serif text-2xl font-bold text-hacienda-charcoal mb-2">Envíanos un Mensaje</h3>
+                    <p class="text-xs sm:text-sm text-hacienda-charcoal/70 mb-6">
+                        Completa el siguiente formulario y nuestro equipo de recepción te responderá a la brevedad.
+                    </p>
+
+                    <form id="contact-form" novalidate class="space-y-4">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-hacienda-charcoal/75 mb-1">Nombre Completo *</label>
+                                <input type="text" id="contact-name" required placeholder="Ej. Juan Pérez" class="w-full bg-hacienda-cream border border-hacienda-gold/40 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-hacienda-terracotta">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-hacienda-charcoal/75 mb-1">Teléfono / WhatsApp *</label>
+                                <input type="tel" id="contact-phone" required placeholder="Ej. 499 123 4567" class="w-full bg-hacienda-cream border border-hacienda-gold/40 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-hacienda-terracotta">
+                            </div>
+                        </div>
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-hacienda-charcoal/75 mb-1">Correo Electrónico</label>
+                                <input type="email" id="contact-email" placeholder="correo@ejemplo.com" class="w-full bg-hacienda-cream border border-hacienda-gold/40 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-hacienda-terracotta">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-semibold uppercase tracking-wider text-hacienda-charcoal/75 mb-1">Motivo de Consulta</label>
+                                <select id="contact-subject" class="w-full bg-hacienda-cream border border-hacienda-gold/40 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-hacienda-terracotta">
+                                    <option value="Reservación de Habitación">Reservación de Habitación</option>
+                                    <option value="Restaurante María Bonita / Buffet">Restaurante María Bonita / Buffet</option>
+                                    <option value="Salón Cielito Lindo / Eventos">Salón Cielito Lindo / Eventos</option>
+                                    <option value="Convenios Empresariales / Facturación">Convenios Empresariales / Facturación</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold uppercase tracking-wider text-hacienda-charcoal/75 mb-1">Mensaje o Detalles de tu Estancia *</label>
+                            <textarea id="contact-message" rows="3" required placeholder="Indícanos fechas tentativas, número de personas o cualquier solicitud especial..." class="w-full bg-hacienda-cream border border-hacienda-gold/40 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-hacienda-terracotta"></textarea>
+                        </div>
+                        <button type="submit" class="w-full sm:w-auto bg-hacienda-terracotta hover:bg-hacienda-terracottaDark text-white font-semibold text-sm px-8 py-3.5 rounded-xl shadow transition-colors flex items-center justify-center gap-2">
+                            <i class="fa-solid fa-paper-plane"></i>
+                            <span>Enviar Solicitud</span>
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Mapa Interactivo Embebido de Colotlán, Jalisco -->
+                <div class="rounded-3xl overflow-hidden border border-hacienda-gold/30 shadow-sm h-64 relative bg-hacienda-sand">
+                    <iframe 
+                        title="Mapa de ubicación Hotel Hacienda de los Gálvez en Colotlán, Jalisco"
+                        src="https://www.google.com/maps?q=Hotel+Hacienda+de+los+Galvez+Colotlan+Jalisco&output=embed" 
+                        class="w-full h-full border-0" 
+                        loading="lazy" 
+                        referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PIE DE PÁGINA (FOOTER) -->
+    <footer class="bg-hacienda-charcoal text-hacienda-sand pt-16 pb-10 border-t-4 border-hacienda-terracotta">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+                <!-- Columna 1: Identidad -->
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="bg-hacienda-cream/95 px-3 py-1.5 rounded-xl inline-flex items-center shadow-sm shrink-0">
+                            <img
+                                src="./logo/logo-hotel.png"
+                                alt="Logotipo de Hotel Hacienda de los Gálvez en Colotlán, Jalisco"
+                                loading="lazy"
+                                decoding="async"
+                                class="h-11 w-auto object-contain"
+                            >
+                        </div>
+                        <span class="font-serif text-2xl font-bold text-white leading-tight">Hacienda de los Gálvez</span>
+                    </div>
+                    <p class="text-xs text-hacienda-sand/75 leading-relaxed">
+                        «Un rinconcito de cielo en la Zona Norte de Jalisco». Empresa familiar líder en hospitalidad, gastronomía tradicional y convenciones en Colotlán, Jalisco.
+                    </p>
+                </div>
+
+                <!-- Columna 2: Enlaces Rápidos -->
+                <div>
+                    <h4 class="font-serif text-lg font-bold text-hacienda-gold mb-4">Secciones</h4>
+                    <ul class="space-y-2 text-xs text-hacienda-sand/80">
+                        <li><a href="#nosotros" class="hover:text-white transition-colors">Nosotros (Misión y Visión)</a></li>
+                        <li><a href="#habitaciones" class="hover:text-white transition-colors">64 Habitaciones</a></li>
+                        <li><a href="#restaurante" class="hover:text-white transition-colors">Restaurante María Bonita</a></li>
+                        <li><a href="#eventos" class="hover:text-white transition-colors">Salón «Cielito Lindo»</a></li>
+                        <li><a href="#instalaciones" class="hover:text-white transition-colors">Galería de Instalaciones</a></li>
+                    </ul>
+                </div>
+
+                <!-- Columna 3: Horarios de Servicio -->
+                <div>
+                    <h4 class="font-serif text-lg font-bold text-hacienda-gold mb-4">Horarios</h4>
+                    <ul class="space-y-2 text-xs text-hacienda-sand/80">
+                        <li><strong>Recepción Hotel:</strong> Abierto 24 Horas</li>
+                        <li><strong>Check-in:</strong> 15:00 hrs</li>
+                        <li><strong>Check-out:</strong> 12:00 hrs</li>
+                        <li><strong>Restaurante María Bonita:</strong> 08:00 a 22:00 hrs</li>
+                        <li><strong>Buffet Tradicional:</strong> Domingos</li>
+                    </ul>
+                </div>
+
+                <!-- Columna 4: Contacto Directo -->
+                <div>
+                    <h4 class="font-serif text-lg font-bold text-hacienda-gold mb-4">Contacto</h4>
+                    <ul class="space-y-2 text-xs text-hacienda-sand/80">
+                        <li>San Cristóbal Magallanes #20, Colotlán, Jal.</li>
+                        <li>Carr. Federal No. 23 Km 187</li>
+                        <li>Tel: <a href="tel:+524999922035" class="text-hacienda-goldLight hover:underline">+52 (499) 992 2035</a></li>
+                        <li>Email: h_h_galvez@hotmail.com</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-hacienda-sand/60 gap-4">
+                <p>&copy; <span id="current-year"></span> Hotel Hacienda de los Gálvez. Todos los derechos reservados.</p>
+                <p>Colotlán, Jalisco, México &bull; «Capital Mundial del Piteado»</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BOTÓN FLOTANTE DE WHATSAPP -->
+    <a
+        id="floating-whatsapp-btn"
+        href="https://wa.me/523327957155?text=Hola%2C%20Hotel%20Hacienda%20de%20los%20G%C3%A1lvez%2C%20me%20gustar%C3%ADa%20recibir%20informaci%C3%B3n."
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Contactar por WhatsApp al Hotel Hacienda de los Gálvez"
+        class="fixed bottom-5 right-5 sm:bottom-6 sm:right-6 z-40 group w-14 h-14 sm:w-16 sm:h-16 rounded-full bg-[#25D366] hover:bg-[#1EBE5D] text-white border-2 border-white/80 shadow-[0_10px_28px_-6px_rgba(31,29,26,0.35)] hover:shadow-[0_14px_32px_-6px_rgba(30,190,93,0.55)] flex items-center justify-center transition-all duration-300 hover:-translate-y-0.5 active:translate-y-0 focus:outline-none focus-visible:ring-4 focus-visible:ring-[#25D366]/45"
+    >
+        <span
+            aria-hidden="true"
+            class="pointer-events-none hidden md:flex items-center whitespace-nowrap absolute right-full mr-3 px-3.5 py-2 rounded-full bg-hacienda-charcoal/95 text-hacienda-cream text-xs font-medium tracking-wide shadow-lg border border-hacienda-gold/30 opacity-0 translate-x-2 group-hover:opacity-100 group-hover:translate-x-0 group-focus-visible:opacity-100 group-focus-visible:translate-x-0 transition-all duration-200"
+        >
+            Escríbenos por WhatsApp
+        </span>
+        <i class="fa-brands fa-whatsapp text-2xl sm:text-3xl transition-transform duration-300 group-hover:scale-110" aria-hidden="true"></i>
+    </a>
+
+    <!-- MODAL INTERACTIVO DE RESERVACIÓN -->
+    <div id="booking-modal" class="fixed inset-0 z-50 hidden bg-black/70 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-hacienda-cream border-2 border-hacienda-gold rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative fade-in">
+            <button onclick="closeBookingModal()" aria-label="Cerrar ventana" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-hacienda-sand text-hacienda-charcoal hover:bg-hacienda-terracotta hover:text-white transition-colors flex items-center justify-center">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="inline-flex items-center gap-2 text-hacienda-terracotta font-semibold text-xs uppercase tracking-widest mb-1">
+                <i class="fa-solid fa-concierge-bell"></i>
+                <span>Reservación Directa</span>
+            </div>
+            <h3 class="font-serif text-3xl font-bold text-hacienda-charcoal mb-2">Solicitar Disponibilidad</h3>
+            <p class="text-xs text-hacienda-charcoal/75 mb-6">
+                Confirma tus datos para preparar tu estancia en <strong>Hotel Hacienda de los Gálvez</strong>.
+            </p>
+
+            <form id="modal-booking-form" novalidate class="space-y-4">
+                <div>
+                    <label for="modal-room" class="block text-xs font-semibold uppercase tracking-wider text-hacienda-charcoal/75 mb-1">Servicio / Habitación Seleccionada</label>
+                    <select id="modal-room" class="w-full bg-hacienda-sand/80 font-semibold text-hacienda-terracotta border border-hacienda-gold/40 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-hacienda-terracotta">
+                        <option value="Habitación Sencilla o Doble">Habitación Sencilla o Doble</option>
+                        <option value="Habitación King Size">Habitación King Size</option>
+                        <option value="Suite">Suite</option>
+                    </select>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-hacienda-charcoal/75 mb-1">Nombre Completo *</label>
+                        <input type="text" id="modal-name" required placeholder="Tu nombre" class="w-full bg-white border border-hacienda-gold/40 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-hacienda-terracotta">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-hacienda-charcoal/75 mb-1">Teléfono *</label>
+                        <input type="tel" id="modal-phone" required placeholder="10 dígitos" class="w-full bg-white border border-hacienda-gold/40 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-hacienda-terracotta">
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-hacienda-charcoal/75 mb-1">Fecha de Llegada *</label>
+                        <input type="date" id="modal-checkin" required class="w-full bg-white border border-hacienda-gold/40 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-hacienda-terracotta">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-semibold uppercase tracking-wider text-hacienda-charcoal/75 mb-1">Personas *</label>
+                        <select id="modal-guests" required class="w-full bg-white border border-hacienda-gold/40 rounded-lg px-3.5 py-2.5 text-sm focus:outline-none focus:border-hacienda-terracotta">
+                            <option value="1 a 2 Personas">1 a 2 Personas</option>
+                            <option value="3 a 4 Personas">3 a 4 Personas</option>
+                            <option value="Más de 5 Personas / Grupo">Más de 5 Personas / Grupo</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="pt-2 flex flex-col sm:flex-row gap-3">
+                    <button type="submit" class="flex-1 bg-hacienda-terracotta hover:bg-hacienda-terracottaDark text-white font-semibold py-3 px-5 rounded-xl shadow transition-colors flex items-center justify-center gap-2 text-sm">
+                        <i class="fa-solid fa-check-circle"></i>
+                        <span>Confirmar Solicitud</span>
+                    </button>
+                    <a href="tel:+524999922035" class="bg-hacienda-sand hover:bg-hacienda-gold/30 text-hacienda-charcoal font-semibold py-3 px-4 rounded-xl text-center text-sm flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-phone text-hacienda-terracotta"></i>
+                        <span>Llamar al Hotel</span>
+                    </a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- LIGHTBOX MODAL DE GALERÍA -->
+    <div id="lightbox-modal" class="fixed inset-0 z-50 hidden bg-hacienda-charcoal/95 backdrop-blur-md flex items-center justify-center p-4 sm:p-6" role="dialog" aria-modal="true" aria-label="Visor de fotografías">
+        <button type="button" onclick="closeLightbox()" aria-label="Cerrar galería" class="absolute top-4 right-4 sm:top-6 sm:right-6 z-20 w-11 h-11 rounded-full bg-white/10 hover:bg-hacienda-terracotta text-white border border-white/20 flex items-center justify-center transition-colors">
+            <i class="fa-solid fa-xmark text-lg"></i>
+        </button>
+
+        <button type="button" id="lightbox-prev" onclick="changeLightboxImage(-1)" aria-label="Imagen anterior" class="absolute left-2 sm:left-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-hacienda-charcoal/70 hover:bg-hacienda-terracotta text-white border border-hacienda-gold/40 flex items-center justify-center transition-colors">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+
+        <div class="relative max-w-5xl w-full flex flex-col items-center fade-in">
+            <img id="lightbox-img" alt="Fotografía ampliada de Hotel Hacienda de los Gálvez, Colotlán, Jalisco" decoding="async" class="max-h-[75vh] w-auto max-w-full object-contain rounded-2xl border-2 border-hacienda-gold/40 shadow-2xl bg-black/40">
+            <div class="mt-4 text-center max-w-2xl px-4">
+                <p id="lightbox-caption" class="font-serif text-lg sm:text-xl text-hacienda-cream font-semibold"></p>
+                <span id="lightbox-counter" class="inline-block mt-1 text-xs uppercase tracking-[0.2em] text-hacienda-goldLight font-semibold"></span>
+            </div>
+        </div>
+
+        <button type="button" id="lightbox-next" onclick="changeLightboxImage(1)" aria-label="Imagen siguiente" class="absolute right-2 sm:right-6 top-1/2 -translate-y-1/2 z-20 w-11 h-11 sm:w-12 sm:h-12 rounded-full bg-hacienda-charcoal/70 hover:bg-hacienda-terracotta text-white border border-hacienda-gold/40 flex items-center justify-center transition-colors">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+    </div>
+
+    <!-- NOTIFICACIÓN FLOTANTE PERSONALIZADA (REEMPLAZA ALERT) -->
+    <div id="toast-notification" class="fixed bottom-24 sm:bottom-28 left-4 right-4 sm:left-auto sm:right-6 z-50 hidden sm:max-w-md bg-hacienda-olive text-white px-6 py-4 rounded-2xl shadow-2xl border-2 border-hacienda-gold flex items-start gap-4 fade-in">
+        <i id="toast-icon" class="fa-solid fa-circle-check text-hacienda-gold text-2xl mt-0.5"></i>
+        <div class="flex-1">
+            <h4 id="toast-title" class="font-serif font-bold text-lg text-hacienda-goldLight">Solicitud Lista</h4>
+            <p id="toast-message" class="text-xs text-hacienda-sand/90 leading-relaxed mt-1"></p>
+        </div>
+        <button onclick="hideToast()" class="text-white/60 hover:text-white">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <script>
+        // Inicializar año actual y fechas por defecto (en zona horaria local)
+        document.getElementById('current-year').textContent = new Date().getFullYear();
+
+        const today = new Date();
+        const tomorrow = new Date(today);
+        tomorrow.setDate(tomorrow.getDate() + 1);
+
+        const formatDate = (date) => {
+            const year = date.getFullYear();
+            const month = String(date.getMonth() + 1).padStart(2, '0');
+            const day = String(date.getDate()).padStart(2, '0');
+            return `${year}-${month}-${day}`;
+        };
+        
+        const quickCheckin = document.getElementById('quick-checkin');
+        const quickCheckout = document.getElementById('quick-checkout');
+        const modalCheckin = document.getElementById('modal-checkin');
+
+        if (quickCheckin && quickCheckout) {
+            quickCheckin.value = formatDate(today);
+            quickCheckin.min = formatDate(today);
+            quickCheckout.value = formatDate(tomorrow);
+            quickCheckout.min = formatDate(tomorrow);
+        }
+        if (modalCheckin) {
+            modalCheckin.value = formatDate(today);
+            modalCheckin.min = formatDate(today);
+        }
+
+        // Control del Menú Móvil
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const menuIcon = document.getElementById('menu-icon');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            if (mobileMenu.classList.contains('hidden')) {
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            } else {
+                menuIcon.classList.remove('fa-bars');
+                menuIcon.classList.add('fa-xmark');
+            }
+        });
+
+        document.querySelectorAll('.mobile-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuIcon.classList.remove('fa-xmark');
+                menuIcon.classList.add('fa-bars');
+            });
+        });
+
+        // Control de Videos (Hero y Suite) respetando prefers-reduced-motion
+        const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        function setupVideoControl(videoId, buttonId, iconId, pauseLabel, playLabel) {
+            const video = document.getElementById(videoId);
+            const btn = document.getElementById(buttonId);
+            const icon = document.getElementById(iconId);
+            if (!video || !btn || !icon) return;
+
+            const syncUI = () => {
+                if (video.paused) {
+                    icon.classList.remove('fa-pause');
+                    icon.classList.add('fa-play');
+                    btn.setAttribute('aria-label', playLabel);
+                } else {
+                    icon.classList.remove('fa-play');
+                    icon.classList.add('fa-pause');
+                    btn.setAttribute('aria-label', pauseLabel);
+                }
+            };
+
+            if (prefersReducedMotion) {
+                video.removeAttribute('autoplay');
+                video.pause();
+                syncUI();
+            } else {
+                const playPromise = video.play();
+                if (playPromise && typeof playPromise.catch === 'function') {
+                    playPromise.catch(() => syncUI());
+                }
+            }
+
+            video.addEventListener('play', syncUI);
+            video.addEventListener('pause', syncUI);
+
+            btn.addEventListener('click', () => {
+                if (video.paused) {
+                    video.play().catch(() => {});
+                } else {
+                    video.pause();
+                }
+                syncUI();
+            });
+        }
+
+        setupVideoControl('hero-video', 'hero-video-toggle', 'hero-video-icon', 'Pausar video de portada', 'Reproducir video de portada');
+        setupVideoControl('suite-video', 'suite-video-toggle', 'suite-video-icon', 'Pausar video recorrido de la Suite', 'Reproducir video recorrido de la Suite');
+
+        // Filtrado de Galería de Instalaciones
+        function filterGallery(category) {
+            const items = document.querySelectorAll('.gallery-item');
+            const buttons = document.querySelectorAll('.gallery-btn');
+
+            buttons.forEach(btn => {
+                if (btn.dataset.filter === category) {
+                    btn.classList.remove('bg-hacienda-sand', 'text-hacienda-charcoal');
+                    btn.classList.add('bg-hacienda-terracotta', 'text-white');
+                } else {
+                    btn.classList.add('bg-hacienda-sand', 'text-hacienda-charcoal');
+                    btn.classList.remove('bg-hacienda-terracotta', 'text-white');
+                }
+            });
+
+            items.forEach(item => {
+                if (category === 'all' || item.dataset.category === category) {
+                    item.classList.remove('hidden');
+                    item.classList.add('fade-in');
+                } else {
+                    item.classList.add('hidden');
+                }
+            });
+        }
+
+        // Lightbox de Galería y Habitaciones
+        const lightboxGroups = {
+            nosotros: [
+                { src: './fotos/fotos-areas/areas-exterior-01.jpg', alt: 'Fachada tradicional entre buganvilias y jardines de Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Fachada tradicional enmarcada por buganvilias y jardines' },
+                { src: './fotos/fotos-areas/areas-dron-05.jpg', alt: 'Reflejo de los arcos y palmeras sobre la alberca de Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Reflejo de nuestra arquitectura y palmeras en la alberca' }
+            ],
+            'sencilla-doble': [
+                { src: './fotos/fotos-sencilla-o-doble/sencilla-doble-03.jpg', alt: 'Habitación Sencilla o Doble con dos camas matrimoniales en Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Habitación Sencilla o Doble — 2 camas matrimoniales con diseño cálido' },
+                { src: './fotos/fotos-sencilla-o-doble/sencilla-doble-01.jpg', alt: 'Habitación Sencilla o Doble con dos camas matrimoniales y baño equipado en Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Habitación Sencilla o Doble — Espacio amplio y luminoso' },
+                { src: './fotos/fotos-sencilla-o-doble/sencilla-doble-02.jpg', alt: 'Habitación Sencilla o Doble en tonos verde salvia en Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Habitación Sencilla o Doble — Frescura y descanso garantizado' },
+                { src: './fotos/fotos-sencilla-o-doble/sencilla-doble-04.jpg', alt: 'Habitación Sencilla o Doble equipada con TV y clóset en Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Habitación Sencilla o Doble — Equipada con TV, clóset y baño completo' }
+            ],
+            'king-size': [
+                { src: './fotos/fotos-king-size/king-size-02.jpg', alt: 'Habitación King Size luminosa con sillón de lectura en Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Habitación King Size — Amplitud, luz natural y área de descanso' },
+                { src: './fotos/fotos-king-size/king-size-01.jpg', alt: 'Habitación King Size con escritorio de trabajo en Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Habitación King Size — Escritorio de trabajo y ventana con arco' },
+                { src: './fotos/fotos-king-size/king-size-03.jpg', alt: 'Habitación King Size en tonos terracota en Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Habitación King Size — Acabados cálidos y acceso a baño privado' }
+            ],
+            suite: [
+                { src: './fotos/fotos-suite/suite-04.jpg', alt: 'Sala de estar con frigobar y espejo colonial en la Suite de Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Suite — Sala de estar con frigobar, espejo colonial y baño privado' },
+                { src: './fotos/fotos-suite/suite-01.jpg', alt: 'Recámara privada King Size de la Suite en Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Suite — Recámara principal privada con cama King Size' },
+                { src: './fotos/fotos-suite/suite-02.jpg', alt: 'Segunda recámara con dos camas matrimoniales en la Suite de Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Suite — Segunda recámara familiar con 2 camas matrimoniales' },
+                { src: './fotos/fotos-suite/suite-03.jpg', alt: 'Sala de estar con sillones de piel en la Suite de Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Suite — Acogedora estancia con sillones de piel y ventana luminosa' }
+            ],
+            restaurante: [
+                { src: './fotos/fotos-restaurante/restaurante-02.jpg', alt: 'Terraza exterior del Restaurante María Bonita en Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Restaurante «María Bonita» — Terraza exterior con vista a jardines' },
+                { src: './fotos/fotos-restaurante/restaurante-01.jpg', alt: 'Terraza techada del Restaurante María Bonita en Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Restaurante «María Bonita» — Terraza techada con vigas de madera' },
+                { src: './fotos/fotos-restaurante/restaurante-03.jpg', alt: 'Comedor interior del Restaurante María Bonita en Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Restaurante «María Bonita» — Comedor interior tradicional' },
+                { src: './fotos/fotos-restaurante/restaurante-04.jpg', alt: 'Salón comedor familiar del Restaurante María Bonita en Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Restaurante «María Bonita» — Ambiente acogedor para familias y grupos' }
+            ],
+            eventos: [
+                { src: './fotos/fotos-eventos/eventos-03.jpg', alt: 'Vista panorámica del Salón de Eventos Cielito Lindo en Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Salón «Cielito Lindo» — Gran salón panorámico para bodas y banquetes' },
+                { src: './fotos/fotos-eventos/eventos-02.jpg', alt: 'Montaje imperial con luces cálidas en Salón Cielito Lindo de Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Salón «Cielito Lindo» — Mesas imperiales y cielo de luces cálidas' },
+                { src: './fotos/fotos-eventos/eventos-11.jpg', alt: 'Montaje estilo boho-elegante de boda en Salón Cielito Lindo de Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Salón «Cielito Lindo» — Decoración elegante para bodas y recepciones' },
+                { src: './fotos/fotos-eventos/eventos-01.jpg', alt: 'Mesa montada con platos dorados y flores en Salón Cielito Lindo de Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Salón «Cielito Lindo» — Detalles de montaje y arreglos florales' },
+                { src: './fotos/fotos-eventos/eventos-06.jpg', alt: 'Platillo gourmet de banquetes en Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Banquetes — Alta cocina servida por nuestro equipo gastronómico' },
+                { src: './fotos/fotos-eventos/eventos-07.jpg', alt: 'Pista iluminada en celebración social en Salón Cielito Lindo de Hotel Hacienda de los Gálvez, Colotlán, Jalisco', caption: 'Salón «Cielito Lindo» — Celebraciones inolvidables de XV años y bodas' }
+            ]
+        };
+
+        const lightboxModal = document.getElementById('lightbox-modal');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxCaption = document.getElementById('lightbox-caption');
+        const lightboxCounter = document.getElementById('lightbox-counter');
+        const lightboxPrev = document.getElementById('lightbox-prev');
+        const lightboxNext = document.getElementById('lightbox-next');
+        let activeLightboxItems = [];
+        let activeLightboxIndex = 0;
+
+        function renderLightbox() {
+            const current = activeLightboxItems[activeLightboxIndex];
+            if (!current) return;
+            lightboxImg.src = current.src;
+            lightboxImg.alt = current.alt || current.caption || '';
+            lightboxCaption.textContent = current.caption || '';
+            lightboxCounter.textContent = `${activeLightboxIndex + 1} / ${activeLightboxItems.length}`;
+
+            const showNav = activeLightboxItems.length > 1;
+            lightboxPrev.classList.toggle('hidden', !showNav);
+            lightboxNext.classList.toggle('hidden', !showNav);
+        }
+
+        function openLightbox(items, startIndex = 0) {
+            if (!items || !items.length) return;
+            activeLightboxItems = items;
+            activeLightboxIndex = Math.max(0, Math.min(startIndex, items.length - 1));
+            renderLightbox();
+            lightboxModal.classList.remove('hidden');
+            document.body.classList.add('overflow-hidden');
+        }
+
+        function openLightboxGroup(groupKey, startIndex = 0) {
+            const group = lightboxGroups[groupKey];
+            if (group) openLightbox(group, startIndex);
+        }
+
+        function openGalleryLightbox(clickedEl) {
+            const visibleItems = Array.from(document.querySelectorAll('#gallery-grid .gallery-item:not(.hidden)'));
+            const items = visibleItems.map(el => {
+                const img = el.querySelector('img');
+                return {
+                    src: img ? img.getAttribute('src') : '',
+                    alt: img ? img.getAttribute('alt') : '',
+                    caption: el.dataset.caption || (el.querySelector('h4') ? el.querySelector('h4').textContent : '')
+                };
+            });
+            const startIndex = visibleItems.indexOf(clickedEl);
+            openLightbox(items, startIndex >= 0 ? startIndex : 0);
+        }
+
+        function changeLightboxImage(step) {
+            if (!activeLightboxItems.length) return;
+            activeLightboxIndex = (activeLightboxIndex + step + activeLightboxItems.length) % activeLightboxItems.length;
+            renderLightbox();
+        }
+
+        function closeLightbox() {
+            lightboxModal.classList.add('hidden');
+            document.body.classList.remove('overflow-hidden');
+        }
+
+        lightboxModal.addEventListener('click', (e) => {
+            if (e.target === lightboxModal) closeLightbox();
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (!lightboxModal.classList.contains('hidden')) {
+                if (e.key === 'Escape') closeLightbox();
+                else if (e.key === 'ArrowLeft') changeLightboxImage(-1);
+                else if (e.key === 'ArrowRight') changeLightboxImage(1);
+                return;
+            }
+            if (!bookingModal.classList.contains('hidden') && e.key === 'Escape') {
+                closeBookingModal();
+            }
+        });
+
+        // Modal de Reservación
+        const bookingModal = document.getElementById('booking-modal');
+        const modalRoomSelect = document.getElementById('modal-room');
+
+        function openBookingModal(roomName) {
+            // Limpiar cualquier opción temporal de servicio especial previa
+            Array.from(modalRoomSelect.querySelectorAll('option[data-extra-service="true"]')).forEach(opt => opt.remove());
+
+            const exactOption = Array.from(modalRoomSelect.options).find(opt => opt.value === roomName);
+            if (exactOption) {
+                modalRoomSelect.value = roomName;
+            } else if (roomName) {
+                const extraOpt = document.createElement('option');
+                extraOpt.value = roomName;
+                extraOpt.textContent = roomName;
+                extraOpt.dataset.extraService = 'true';
+                modalRoomSelect.appendChild(extraOpt);
+                modalRoomSelect.value = roomName;
+            } else {
+                modalRoomSelect.selectedIndex = 0;
+            }
+
+            bookingModal.classList.remove('hidden');
+        }
+
+        function closeBookingModal() {
+            bookingModal.classList.add('hidden');
+        }
+
+        bookingModal.addEventListener('click', (e) => {
+            if (e.target === bookingModal) closeBookingModal();
+        });
+
+        // Notificación personalizada (Toast)
+        const toast = document.getElementById('toast-notification');
+        const toastIcon = document.getElementById('toast-icon');
+        const toastTitle = document.getElementById('toast-title');
+        const toastMessage = document.getElementById('toast-message');
+        let toastTimeout;
+
+        function showToast(title, message, type = 'success') {
+            toastTitle.textContent = title;
+            toastMessage.textContent = message;
+            if (toastIcon) {
+                toastIcon.className = type === 'warning'
+                    ? 'fa-solid fa-circle-exclamation text-hacienda-gold text-2xl mt-0.5'
+                    : 'fa-solid fa-circle-check text-hacienda-gold text-2xl mt-0.5';
+            }
+            toast.classList.remove('hidden');
+            clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+            }, 6500);
+        }
+
+        function hideToast() {
+            toast.classList.add('hidden');
+        }
+
+        // Utilidades para cotización dinámica por WhatsApp
+        const WHATSAPP_PHONE = '523327957155';
+        const SPANISH_MONTHS = [
+            'enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio',
+            'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'
+        ];
+
+        function parseLocalISODate(isoDateStr) {
+            if (typeof isoDateStr !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(isoDateStr.trim())) {
+                return null;
+            }
+            const [year, month, day] = isoDateStr.trim().split('-').map(Number);
+            const date = new Date(year, month - 1, day);
+            if (
+                Number.isNaN(date.getTime()) ||
+                date.getFullYear() !== year ||
+                date.getMonth() !== month - 1 ||
+                date.getDate() !== day
+            ) {
+                return null;
+            }
+            return date;
+        }
+
+        function formatSpanishDate(date) {
+            return `${date.getDate()} de ${SPANISH_MONTHS[date.getMonth()]} de ${date.getFullYear()}`;
+        }
+
+        function openWhatsAppUrl(url) {
+            const tempLink = document.createElement('a');
+            tempLink.href = url;
+            tempLink.target = '_blank';
+            tempLink.rel = 'noopener noreferrer';
+            tempLink.style.display = 'none';
+            document.body.appendChild(tempLink);
+            tempLink.click();
+            tempLink.remove();
+        }
+
+        function openWhatsApp(message) {
+            const whatsappUrl = `https://wa.me/${WHATSAPP_PHONE}?text=${encodeURIComponent(message)}`;
+            openWhatsAppUrl(whatsappUrl);
+        }
+
+        // Manejo del Formulario de Barra Rápida -> WhatsApp Dinámico
+        document.getElementById('quick-booking-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const checkinRaw = quickCheckin ? quickCheckin.value.trim() : '';
+            const checkoutRaw = quickCheckout ? quickCheckout.value.trim() : '';
+            const roomSelect = document.getElementById('quick-room');
+            const guestsSelect = document.getElementById('quick-guests');
+
+            // Validar fechas vacías
+            if (!checkinRaw || !checkoutRaw) {
+                showToast(
+                    'Fechas Requeridas',
+                    'Por favor selecciona tanto la fecha de llegada como la fecha de salida para cotizar tu estancia.',
+                    'warning'
+                );
+                if (!checkinRaw && quickCheckin) quickCheckin.focus();
+                else if (quickCheckout) quickCheckout.focus();
+                return;
+            }
+
+            const checkinDate = parseLocalISODate(checkinRaw);
+            const checkoutDate = parseLocalISODate(checkoutRaw);
+
+            if (!checkinDate || !checkoutDate) {
+                showToast(
+                    'Fechas Inválidas',
+                    'Por favor selecciona fechas válidas de llegada y salida para continuar.',
+                    'warning'
+                );
+                if (!checkinDate && quickCheckin) quickCheckin.focus();
+                else if (quickCheckout) quickCheckout.focus();
+                return;
+            }
+
+            // Validar que la fecha de salida no sea anterior a la fecha de llegada
+            if (checkoutDate < checkinDate) {
+                showToast(
+                    'Fechas Inválidas',
+                    'La fecha de salida no puede ser anterior a la fecha de llegada.',
+                    'warning'
+                );
+                if (quickCheckout) quickCheckout.focus();
+                return;
+            }
+
+            const checkinFormatted = formatSpanishDate(checkinDate);
+            const checkoutFormatted = formatSpanishDate(checkoutDate);
+            const roomText = roomSelect
+                ? (roomSelect.options[roomSelect.selectedIndex]?.text.trim() || roomSelect.value)
+                : '';
+            const guestsText = guestsSelect
+                ? (guestsSelect.options[guestsSelect.selectedIndex]?.text.trim() || guestsSelect.value)
+                : '';
+
+            const message = [
+                'Hola, Hotel Hacienda de los Gálvez. Me gustaría cotizar disponibilidad para mi estancia:',
+                `• Llegada: ${checkinFormatted}`,
+                `• Salida: ${checkoutFormatted}`,
+                `• Habitación: ${roomText}`,
+                `• Huéspedes: ${guestsText}`,
+                'Mi nombre es: '
+            ].join('\n');
+
+            openWhatsApp(message);
+        });
+
+        // Manejo del Formulario del Modal -> WhatsApp Dinámico
+        document.getElementById('modal-booking-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const nameInput = document.getElementById('modal-name');
+            const phoneInput = document.getElementById('modal-phone');
+            const guestsSelect = document.getElementById('modal-guests');
+
+            const serviceText = modalRoomSelect
+                ? (modalRoomSelect.options[modalRoomSelect.selectedIndex]?.text.trim() || modalRoomSelect.value.trim())
+                : '';
+            const name = nameInput ? nameInput.value.trim() : '';
+            const phone = phoneInput ? phoneInput.value.trim() : '';
+            const checkinRaw = modalCheckin ? modalCheckin.value.trim() : '';
+            const guestsText = guestsSelect
+                ? (guestsSelect.options[guestsSelect.selectedIndex]?.text.trim() || guestsSelect.value.trim())
+                : '';
+
+            if (!name) {
+                showToast(
+                    'Campos Requeridos',
+                    'Por favor ingresa tu nombre completo para solicitar disponibilidad.',
+                    'warning'
+                );
+                if (nameInput) nameInput.focus();
+                return;
+            }
+
+            if (!phone) {
+                showToast(
+                    'Campos Requeridos',
+                    'Por favor ingresa tu número de teléfono para contactarte.',
+                    'warning'
+                );
+                if (phoneInput) phoneInput.focus();
+                return;
+            }
+
+            if (!checkinRaw) {
+                showToast(
+                    'Campos Requeridos',
+                    'Por favor selecciona tu fecha de llegada.',
+                    'warning'
+                );
+                if (modalCheckin) modalCheckin.focus();
+                return;
+            }
+
+            const checkinDate = parseLocalISODate(checkinRaw);
+            if (!checkinDate) {
+                showToast(
+                    'Fecha Inválida',
+                    'Por favor selecciona una fecha de llegada válida para continuar.',
+                    'warning'
+                );
+                if (modalCheckin) modalCheckin.focus();
+                return;
+            }
+
+            if (!guestsText) {
+                showToast(
+                    'Campos Requeridos',
+                    'Por favor selecciona el número de personas.',
+                    'warning'
+                );
+                if (guestsSelect) guestsSelect.focus();
+                return;
+            }
+
+            const checkinFormatted = formatSpanishDate(checkinDate);
+            const message = [
+                'Hola, Hotel Hacienda de los Gálvez. Solicito disponibilidad para:',
+                `• Servicio/Habitación: ${serviceText}`,
+                `• Nombre: ${name}`,
+                `• Teléfono: ${phone}`,
+                `• Fecha de llegada: ${checkinFormatted}`,
+                `• Personas: ${guestsText}`
+            ].join('\n');
+
+            closeBookingModal();
+            showToast(
+                '¡Solicitud Registrada con Éxito!',
+                `Gracias ${name}. Hemos preparado tu solicitud para "${serviceText}" con llegada el ${checkinFormatted} y abrimos WhatsApp para confirmarla de inmediato.`
+            );
+            e.target.reset();
+            if (modalCheckin) {
+                modalCheckin.value = formatDate(new Date());
+            }
+            openWhatsApp(message);
+        });
+
+        // Manejo del Formulario de Contacto General -> WhatsApp Dinámico
+        document.getElementById('contact-form').addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const nameInput = document.getElementById('contact-name');
+            const phoneInput = document.getElementById('contact-phone');
+            const emailInput = document.getElementById('contact-email');
+            const subjectSelect = document.getElementById('contact-subject');
+            const messageInput = document.getElementById('contact-message');
+
+            const name = nameInput ? nameInput.value.trim() : '';
+            const phone = phoneInput ? phoneInput.value.trim() : '';
+            const emailRaw = emailInput ? emailInput.value.trim() : '';
+            const email = emailRaw || 'No proporcionado';
+            const subjectText = subjectSelect
+                ? (subjectSelect.options[subjectSelect.selectedIndex]?.text.trim() || subjectSelect.value.trim())
+                : '';
+            const userMessage = messageInput ? messageInput.value.trim() : '';
+
+            if (!name) {
+                showToast(
+                    'Campos Requeridos',
+                    'Por favor ingresa tu nombre completo para enviar tu mensaje.',
+                    'warning'
+                );
+                if (nameInput) nameInput.focus();
+                return;
+            }
+
+            if (!phone) {
+                showToast(
+                    'Campos Requeridos',
+                    'Por favor ingresa tu teléfono o WhatsApp para poder responderte.',
+                    'warning'
+                );
+                if (phoneInput) phoneInput.focus();
+                return;
+            }
+
+            if (!userMessage) {
+                showToast(
+                    'Campos Requeridos',
+                    'Por favor escribe tu mensaje o detalles de tu estancia antes de enviar.',
+                    'warning'
+                );
+                if (messageInput) messageInput.focus();
+                return;
+            }
+
+            const message = [
+                'Hola, Hotel Hacienda de los Gálvez. Les contacto desde su sitio web:',
+                `• Nombre: ${name}`,
+                `• Teléfono: ${phone}`,
+                `• Correo: ${email}`,
+                `• Motivo: ${subjectText}`,
+                `• Mensaje: ${userMessage}`
+            ].join('\n');
+
+            showToast(
+                'Mensaje Enviado al Hotel',
+                `Gracias ${name}. Tu mensaje sobre "${subjectText}" está listo y abrimos WhatsApp para que recepción te atienda a la brevedad.`
+            );
+            e.target.reset();
+            openWhatsApp(message);
+        });
+    </script>
+</body>
+</html>

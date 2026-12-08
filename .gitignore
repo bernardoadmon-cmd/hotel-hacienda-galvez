@@ -1,0 +1,9 @@
+# Respaldos locales (no utilizados en producción)
+index.backup.html
+videos/originales-respaldo/
+fotos/originales-respaldo/
+
+# Archivos de sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
